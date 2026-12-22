@@ -296,6 +296,7 @@ primary,Algeria,Africa,Crude oil,Closing stocks,2026-06,8773.0,kbbl
 primary,Algeria,Africa,Crude oil,Closing stocks,2026-07,8334.0,kbbl
 primary,Algeria,Africa,Crude oil,Closing stocks,2026-08,7728.0,kbbl
 primary,Algeria,Africa,Crude oil,Closing stocks,2026-09,7639.0,kbbl
+primary,Algeria,Africa,Crude oil,Closing stocks,2026-10,7007.0,kbbl
 primary,Angola,Africa,Crude oil,Closing stocks,2007-01,0.0,kbbl
 primary,Angola,Africa,Crude oil,Closing stocks,2007-02,0.0,kbbl
 primary,Angola,Africa,Crude oil,Closing stocks,2007-03,0.0,kbbl
@@ -533,6 +534,7 @@ primary,Angola,Africa,Crude oil,Closing stocks,2026-06,,kbbl
 primary,Angola,Africa,Crude oil,Closing stocks,2026-07,,kbbl
 primary,Angola,Africa,Crude oil,Closing stocks,2026-08,,kbbl
 primary,Angola,Africa,Crude oil,Closing stocks,2026-09,,kbbl
+primary,Angola,Africa,Crude oil,Closing stocks,2026-10,,kbbl
 primary,Brazil,South America,Crude oil,Closing stocks,2002-01,29813.0,kbbl
 primary,Brazil,South America,Crude oil,Closing stocks,2002-02,31787.0,kbbl
 primary,Brazil,South America,Crude oil,Closing stocks,2002-03,27926.0,kbbl
@@ -1124,8 +1126,9 @@ primary,Canada,North America,Crude oil,Closing stocks,2026-04,57323.86,kbbl
 primary,Canada,North America,Crude oil,Closing stocks,2026-05,56586.86,kbbl
 primary,Canada,North America,Crude oil,Closing stocks,2026-06,57662.88,kbbl
 primary,Canada,North America,Crude oil,Closing stocks,2026-07,57006.95,kbbl
-primary,Canada,North America,Crude oil,Closing stocks,2026-08,57279.64,kbbl
-primary,Canada,North America,Crude oil,Closing stocks,2026-09,63079.83,kbbl
+primary,Canada,North America,Crude oil,Closing stocks,2026-08,56107.81,kbbl
+primary,Canada,North America,Crude oil,Closing stocks,2026-09,56387.87,kbbl
+primary,Canada,North America,Crude oil,Closing stocks,2026-10,56579.49,kbbl
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2002-01,,kbbl
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2002-02,,kbbl
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2002-03,,kbbl
@@ -1423,6 +1426,7 @@ primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2026-06,,kbbl
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2026-07,,kbbl
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2026-08,,kbbl
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2026-09,,kbbl
+primary,Iran (Islamic Rep.),Middle East,Crude oil,Closing stocks,2026-10,,kbbl
 primary,Kuwait,Middle East,Crude oil,Closing stocks,2002-01,,kbbl
 primary,Kuwait,Middle East,Crude oil,Closing stocks,2002-02,,kbbl
 primary,Kuwait,Middle East,Crude oil,Closing stocks,2002-03,,kbbl
@@ -1720,6 +1724,7 @@ primary,Kuwait,Middle East,Crude oil,Closing stocks,2026-06,0.0,kbbl
 primary,Kuwait,Middle East,Crude oil,Closing stocks,2026-07,0.0,kbbl
 primary,Kuwait,Middle East,Crude oil,Closing stocks,2026-08,0.0,kbbl
 primary,Kuwait,Middle East,Crude oil,Closing stocks,2026-09,0.0,kbbl
+primary,Kuwait,Middle East,Crude oil,Closing stocks,2026-10,0.0,kbbl
 primary,Libya,Africa,Crude oil,Closing stocks,2002-01,,kbbl
 primary,Libya,Africa,Crude oil,Closing stocks,2002-02,,kbbl
 primary,Libya,Africa,Crude oil,Closing stocks,2002-03,,kbbl
@@ -2017,6 +2022,7 @@ primary,Libya,Africa,Crude oil,Closing stocks,2026-06,11241.0,kbbl
 primary,Libya,Africa,Crude oil,Closing stocks,2026-07,10311.0,kbbl
 primary,Libya,Africa,Crude oil,Closing stocks,2026-08,10746.0,kbbl
 primary,Libya,Africa,Crude oil,Closing stocks,2026-09,,kbbl
+primary,Libya,Africa,Crude oil,Closing stocks,2026-10,,kbbl
 primary,Nigeria,Africa,Crude oil,Closing stocks,2002-01,8308.0,kbbl
 primary,Nigeria,Africa,Crude oil,Closing stocks,2002-02,9296.0,kbbl
 primary,Nigeria,Africa,Crude oil,Closing stocks,2002-03,12834.0,kbbl
@@ -2313,7 +2319,8 @@ primary,Nigeria,Africa,Crude oil,Closing stocks,2026-05,32945.0,kbbl
 primary,Nigeria,Africa,Crude oil,Closing stocks,2026-06,30844.0,kbbl
 primary,Nigeria,Africa,Crude oil,Closing stocks,2026-07,32014.0,kbbl
 primary,Nigeria,Africa,Crude oil,Closing stocks,2026-08,29152.0,kbbl
-primary,Nigeria,Africa,Crude oil,Closing stocks,2026-09,,kbbl
+primary,Nigeria,Africa,Crude oil,Closing stocks,2026-09,25213.0,kbbl
+primary,Nigeria,Africa,Crude oil,Closing stocks,2026-10,29648.0,kbbl
 primary,Norway,Europe,Crude oil,Closing stocks,2002-01,20591.78,kbbl
 primary,Norway,Europe,Crude oil,Closing stocks,2002-02,19559.98,kbbl
 primary,Norway,Europe,Crude oil,Closing stocks,2002-03,9956.87,kbbl
@@ -2610,7 +2617,8 @@ primary,Norway,Europe,Crude oil,Closing stocks,2026-05,15911.83,kbbl
 primary,Norway,Europe,Crude oil,Closing stocks,2026-06,15653.88,kbbl
 primary,Norway,Europe,Crude oil,Closing stocks,2026-07,16796.23,kbbl
 primary,Norway,Europe,Crude oil,Closing stocks,2026-08,18535.55,kbbl
-primary,Norway,Europe,Crude oil,Closing stocks,2026-09,18343.93,kbbl
+primary,Norway,Europe,Crude oil,Closing stocks,2026-09,14135.66,kbbl
+primary,Norway,Europe,Crude oil,Closing stocks,2026-10,22456.39,kbbl
 primary,Russian Federation,Europe,Crude oil,Closing stocks,2002-01,431797.2,kbbl
 primary,Russian Federation,Europe,Crude oil,Closing stocks,2002-02,420820.4,kbbl
 primary,Russian Federation,Europe,Crude oil,Closing stocks,2002-03,445773.6,kbbl
@@ -2908,6 +2916,7 @@ primary,Russian Federation,Europe,Crude oil,Closing stocks,2026-06,,kbbl
 primary,Russian Federation,Europe,Crude oil,Closing stocks,2026-07,,kbbl
 primary,Russian Federation,Europe,Crude oil,Closing stocks,2026-08,,kbbl
 primary,Russian Federation,Europe,Crude oil,Closing stocks,2026-09,,kbbl
+primary,Russian Federation,Europe,Crude oil,Closing stocks,2026-10,,kbbl
 primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2002-01,159477.0,kbbl
 primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2002-02,158427.0,kbbl
 primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2002-03,154838.0,kbbl
@@ -3205,6 +3214,7 @@ primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2026-06,144210.0,kbbl
 primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2026-07,175632.0,kbbl
 primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2026-08,143197.0,kbbl
 primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2026-09,153907.0,kbbl
+primary,Saudi Arabia,Middle East,Crude oil,Closing stocks,2026-10,200326.0,kbbl
 primary,United States of America,North America,Crude oil,Closing stocks,2002-01,787774.0,kbbl
 primary,United States of America,North America,Crude oil,Closing stocks,2002-02,802419.0,kbbl
 primary,United States of America,North America,Crude oil,Closing stocks,2002-03,808272.0,kbbl
@@ -3501,7 +3511,8 @@ primary,United States of America,North America,Crude oil,Closing stocks,2026-05,
 primary,United States of America,North America,Crude oil,Closing stocks,2026-06,581625.0,kbbl
 primary,United States of America,North America,Crude oil,Closing stocks,2026-07,568660.0,kbbl
 primary,United States of America,North America,Crude oil,Closing stocks,2026-08,557279.0,kbbl
-primary,United States of America,North America,Crude oil,Closing stocks,2026-09,562994.0,kbbl
+primary,United States of America,North America,Crude oil,Closing stocks,2026-09,560210.0,kbbl
+primary,United States of America,North America,Crude oil,Closing stocks,2026-10,547832.0,kbbl
 primary,Venezuela,South America,Crude oil,Closing stocks,2002-01,,kbbl
 primary,Venezuela,South America,Crude oil,Closing stocks,2002-02,,kbbl
 primary,Venezuela,South America,Crude oil,Closing stocks,2002-03,,kbbl
@@ -3799,6 +3810,7 @@ primary,Venezuela,South America,Crude oil,Closing stocks,2026-06,20619.0,kbbl
 primary,Venezuela,South America,Crude oil,Closing stocks,2026-07,22074.0,kbbl
 primary,Venezuela,South America,Crude oil,Closing stocks,2026-08,16106.0,kbbl
 primary,Venezuela,South America,Crude oil,Closing stocks,2026-09,14256.0,kbbl
+primary,Venezuela,South America,Crude oil,Closing stocks,2026-10,14367.0,kbbl
 primary,Algeria,Africa,Crude oil,Exports,2002-01,364.0,kb/d
 primary,Algeria,Africa,Crude oil,Exports,2002-02,403.0,kb/d
 primary,Algeria,Africa,Crude oil,Exports,2002-03,364.0,kb/d
@@ -4096,6 +4108,7 @@ primary,Algeria,Africa,Crude oil,Exports,2026-06,342.0,kb/d
 primary,Algeria,Africa,Crude oil,Exports,2026-07,415.0,kb/d
 primary,Algeria,Africa,Crude oil,Exports,2026-08,386.0,kb/d
 primary,Algeria,Africa,Crude oil,Exports,2026-09,409.0,kb/d
+primary,Algeria,Africa,Crude oil,Exports,2026-10,376.0,kb/d
 primary,Angola,Africa,Crude oil,Exports,2007-01,1615.0,kb/d
 primary,Angola,Africa,Crude oil,Exports,2007-02,1665.0,kb/d
 primary,Angola,Africa,Crude oil,Exports,2007-03,1675.0,kb/d
@@ -4333,6 +4346,7 @@ primary,Angola,Africa,Crude oil,Exports,2026-06,,kb/d
 primary,Angola,Africa,Crude oil,Exports,2026-07,,kb/d
 primary,Angola,Africa,Crude oil,Exports,2026-08,,kb/d
 primary,Angola,Africa,Crude oil,Exports,2026-09,,kb/d
+primary,Angola,Africa,Crude oil,Exports,2026-10,,kb/d
 primary,Brazil,South America,Crude oil,Exports,2002-01,112.0645,kb/d
 primary,Brazil,South America,Crude oil,Exports,2002-02,122.9286,kb/d
 primary,Brazil,South America,Crude oil,Exports,2002-03,244.0968,kb/d
@@ -4911,7 +4925,7 @@ primary,Canada,North America,Crude oil,Exports,2025-03,3760.3642,kb/d
 primary,Canada,North America,Crude oil,Exports,2025-04,3589.6813,kb/d
 primary,Canada,North America,Crude oil,Exports,2025-05,3742.2958,kb/d
 primary,Canada,North America,Crude oil,Exports,2025-06,3690.4047,kb/d
-primary,Canada,North America,Crude oil,Exports,2025-07,3583.4842,kb/d
+primary,Canada,North America,Crude oil,Exports,2025-07,3806.4861,kb/d
 primary,Canada,North America,Crude oil,Exports,2025-08,3699.74,kb/d
 primary,Canada,North America,Crude oil,Exports,2025-09,3737.5727,kb/d
 primary,Canada,North America,Crude oil,Exports,2025-10,3622.7116,kb/d
@@ -4924,8 +4938,9 @@ primary,Canada,North America,Crude oil,Exports,2026-04,3939.265,kb/d
 primary,Canada,North America,Crude oil,Exports,2026-05,3810.29,kb/d
 primary,Canada,North America,Crude oil,Exports,2026-06,3821.5907,kb/d
 primary,Canada,North America,Crude oil,Exports,2026-07,3740.6316,kb/d
-primary,Canada,North America,Crude oil,Exports,2026-08,3750.6168,kb/d
-primary,Canada,North America,Crude oil,Exports,2026-09,3822.3277,kb/d
+primary,Canada,North America,Crude oil,Exports,2026-08,3809.8145,kb/d
+primary,Canada,North America,Crude oil,Exports,2026-09,3817.66,kb/d
+primary,Canada,North America,Crude oil,Exports,2026-10,3778.9081,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2002-01,1950.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2002-02,1872.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2002-03,1881.0,kb/d
@@ -5223,6 +5238,7 @@ primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2026-06,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2026-07,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2026-08,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2026-09,,kb/d
+primary,Iran (Islamic Rep.),Middle East,Crude oil,Exports,2026-10,,kb/d
 primary,Kuwait,Middle East,Crude oil,Exports,2002-01,1046.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Exports,2002-02,1087.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Exports,2002-03,1047.0,kb/d
@@ -5520,6 +5536,7 @@ primary,Kuwait,Middle East,Crude oil,Exports,2026-06,1060.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Exports,2026-07,1129.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Exports,2026-08,1048.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Exports,2026-09,1100.0,kb/d
+primary,Kuwait,Middle East,Crude oil,Exports,2026-10,1260.0,kb/d
 primary,Libya,Africa,Crude oil,Exports,2002-01,890.0,kb/d
 primary,Libya,Africa,Crude oil,Exports,2002-02,900.0,kb/d
 primary,Libya,Africa,Crude oil,Exports,2002-03,900.0,kb/d
@@ -5817,6 +5834,7 @@ primary,Libya,Africa,Crude oil,Exports,2026-06,1213.0,kb/d
 primary,Libya,Africa,Crude oil,Exports,2026-07,1301.0,kb/d
 primary,Libya,Africa,Crude oil,Exports,2026-08,1257.0,kb/d
 primary,Libya,Africa,Crude oil,Exports,2026-09,,kb/d
+primary,Libya,Africa,Crude oil,Exports,2026-10,,kb/d
 primary,Nigeria,Africa,Crude oil,Exports,2002-01,1694.0,kb/d
 primary,Nigeria,Africa,Crude oil,Exports,2002-02,1559.0,kb/d
 primary,Nigeria,Africa,Crude oil,Exports,2002-03,1515.0,kb/d
@@ -6113,7 +6131,8 @@ primary,Nigeria,Africa,Crude oil,Exports,2026-05,856.0,kb/d
 primary,Nigeria,Africa,Crude oil,Exports,2026-06,976.0,kb/d
 primary,Nigeria,Africa,Crude oil,Exports,2026-07,977.0,kb/d
 primary,Nigeria,Africa,Crude oil,Exports,2026-08,1163.0,kb/d
-primary,Nigeria,Africa,Crude oil,Exports,2026-09,,kb/d
+primary,Nigeria,Africa,Crude oil,Exports,2026-09,1002.0,kb/d
+primary,Nigeria,Africa,Crude oil,Exports,2026-10,755.0,kb/d
 primary,Norway,Europe,Crude oil,Exports,2002-01,2463.0019,kb/d
 primary,Norway,Europe,Crude oil,Exports,2002-02,3002.6875,kb/d
 primary,Norway,Europe,Crude oil,Exports,2002-03,2860.9384,kb/d
@@ -6411,6 +6430,7 @@ primary,Norway,Europe,Crude oil,Exports,2026-06,1707.1377,kb/d
 primary,Norway,Europe,Crude oil,Exports,2026-07,1650.88,kb/d
 primary,Norway,Europe,Crude oil,Exports,2026-08,1639.7061,kb/d
 primary,Norway,Europe,Crude oil,Exports,2026-09,1806.6327,kb/d
+primary,Norway,Europe,Crude oil,Exports,2026-10,1478.5171,kb/d
 primary,Russian Federation,Europe,Crude oil,Exports,2002-01,3013.9968,kb/d
 primary,Russian Federation,Europe,Crude oil,Exports,2002-02,3152.5714,kb/d
 primary,Russian Federation,Europe,Crude oil,Exports,2002-03,4033.9355,kb/d
@@ -6708,6 +6728,7 @@ primary,Russian Federation,Europe,Crude oil,Exports,2026-06,,kb/d
 primary,Russian Federation,Europe,Crude oil,Exports,2026-07,,kb/d
 primary,Russian Federation,Europe,Crude oil,Exports,2026-08,,kb/d
 primary,Russian Federation,Europe,Crude oil,Exports,2026-09,,kb/d
+primary,Russian Federation,Europe,Crude oil,Exports,2026-10,,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Exports,2002-01,5686.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Exports,2002-02,5430.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Exports,2002-03,5507.0,kb/d
@@ -7005,6 +7026,7 @@ primary,Saudi Arabia,Middle East,Crude oil,Exports,2026-06,3993.7,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Exports,2026-07,4124.6129,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Exports,2026-08,4450.7097,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Exports,2026-09,5379.4,kb/d
+primary,Saudi Arabia,Middle East,Crude oil,Exports,2026-10,6268.1935,kb/d
 primary,United States of America,North America,Crude oil,Exports,2002-01,10.9355,kb/d
 primary,United States of America,North America,Crude oil,Exports,2002-02,4.4286,kb/d
 primary,United States of America,North America,Crude oil,Exports,2002-03,8.1935,kb/d
@@ -7301,7 +7323,8 @@ primary,United States of America,North America,Crude oil,Exports,2026-05,5728.38
 primary,United States of America,North America,Crude oil,Exports,2026-06,4735.1,kb/d
 primary,United States of America,North America,Crude oil,Exports,2026-07,3556.2581,kb/d
 primary,United States of America,North America,Crude oil,Exports,2026-08,3991.8065,kb/d
-primary,United States of America,North America,Crude oil,Exports,2026-09,4020.5,kb/d
+primary,United States of America,North America,Crude oil,Exports,2026-09,4097.5667,kb/d
+primary,United States of America,North America,Crude oil,Exports,2026-10,4111.6774,kb/d
 primary,Venezuela,South America,Crude oil,Exports,2002-01,,kb/d
 primary,Venezuela,South America,Crude oil,Exports,2002-02,,kb/d
 primary,Venezuela,South America,Crude oil,Exports,2002-03,,kb/d
@@ -7599,6 +7622,7 @@ primary,Venezuela,South America,Crude oil,Exports,2026-06,863.0,kb/d
 primary,Venezuela,South America,Crude oil,Exports,2026-07,855.0,kb/d
 primary,Venezuela,South America,Crude oil,Exports,2026-08,924.0,kb/d
 primary,Venezuela,South America,Crude oil,Exports,2026-09,946.0,kb/d
+primary,Venezuela,South America,Crude oil,Exports,2026-10,861.0,kb/d
 primary,Algeria,Africa,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Algeria,Africa,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Algeria,Africa,Crude oil,Imports,2002-03,0.0,kb/d
@@ -7896,6 +7920,7 @@ primary,Algeria,Africa,Crude oil,Imports,2026-06,0.0,kb/d
 primary,Algeria,Africa,Crude oil,Imports,2026-07,4.0,kb/d
 primary,Algeria,Africa,Crude oil,Imports,2026-08,7.0,kb/d
 primary,Algeria,Africa,Crude oil,Imports,2026-09,7.0,kb/d
+primary,Algeria,Africa,Crude oil,Imports,2026-10,0.0,kb/d
 primary,Angola,Africa,Crude oil,Imports,2007-01,0.0,kb/d
 primary,Angola,Africa,Crude oil,Imports,2007-02,0.0,kb/d
 primary,Angola,Africa,Crude oil,Imports,2007-03,0.0,kb/d
@@ -8133,6 +8158,7 @@ primary,Angola,Africa,Crude oil,Imports,2026-06,,kb/d
 primary,Angola,Africa,Crude oil,Imports,2026-07,,kb/d
 primary,Angola,Africa,Crude oil,Imports,2026-08,,kb/d
 primary,Angola,Africa,Crude oil,Imports,2026-09,,kb/d
+primary,Angola,Africa,Crude oil,Imports,2026-10,,kb/d
 primary,Brazil,South America,Crude oil,Imports,2002-01,317.6129,kb/d
 primary,Brazil,South America,Crude oil,Imports,2002-02,405.5357,kb/d
 primary,Brazil,South America,Crude oil,Imports,2002-03,354.7742,kb/d
@@ -8711,7 +8737,7 @@ primary,Canada,North America,Crude oil,Imports,2025-03,597.2077,kb/d
 primary,Canada,North America,Crude oil,Imports,2025-04,596.97,kb/d
 primary,Canada,North America,Crude oil,Imports,2025-05,590.3132,kb/d
 primary,Canada,North America,Crude oil,Imports,2025-06,763.0407,kb/d
-primary,Canada,North America,Crude oil,Imports,2025-07,735.8113,kb/d
+primary,Canada,North America,Crude oil,Imports,2025-07,872.9884,kb/d
 primary,Canada,North America,Crude oil,Imports,2025-08,657.1187,kb/d
 primary,Canada,North America,Crude oil,Imports,2025-09,644.875,kb/d
 primary,Canada,North America,Crude oil,Imports,2025-10,659.2584,kb/d
@@ -8724,8 +8750,9 @@ primary,Canada,North America,Crude oil,Imports,2026-04,737.0,kb/d
 primary,Canada,North America,Crude oil,Imports,2026-05,593.6416,kb/d
 primary,Canada,North America,Crude oil,Imports,2026-06,693.2713,kb/d
 primary,Canada,North America,Crude oil,Imports,2026-07,596.97,kb/d
-primary,Canada,North America,Crude oil,Imports,2026-08,682.3194,kb/d
-primary,Canada,North America,Crude oil,Imports,2026-09,715.1357,kb/d
+primary,Canada,North America,Crude oil,Imports,2026-08,681.1306,kb/d
+primary,Canada,North America,Crude oil,Imports,2026-09,531.377,kb/d
+primary,Canada,North America,Crude oil,Imports,2026-10,502.111,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2002-03,0.0,kb/d
@@ -9023,6 +9050,7 @@ primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2026-06,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2026-07,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2026-08,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2026-09,,kb/d
+primary,Iran (Islamic Rep.),Middle East,Crude oil,Imports,2026-10,,kb/d
 primary,Kuwait,Middle East,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Imports,2002-03,0.0,kb/d
@@ -9320,6 +9348,7 @@ primary,Kuwait,Middle East,Crude oil,Imports,2026-06,0.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Imports,2026-07,0.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Imports,2026-08,0.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Imports,2026-09,0.0,kb/d
+primary,Kuwait,Middle East,Crude oil,Imports,2026-10,0.0,kb/d
 primary,Libya,Africa,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Libya,Africa,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Libya,Africa,Crude oil,Imports,2002-03,0.0,kb/d
@@ -9617,6 +9646,7 @@ primary,Libya,Africa,Crude oil,Imports,2026-06,0.0,kb/d
 primary,Libya,Africa,Crude oil,Imports,2026-07,0.0,kb/d
 primary,Libya,Africa,Crude oil,Imports,2026-08,0.0,kb/d
 primary,Libya,Africa,Crude oil,Imports,2026-09,,kb/d
+primary,Libya,Africa,Crude oil,Imports,2026-10,,kb/d
 primary,Nigeria,Africa,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Nigeria,Africa,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Nigeria,Africa,Crude oil,Imports,2002-03,0.0,kb/d
@@ -9913,7 +9943,8 @@ primary,Nigeria,Africa,Crude oil,Imports,2026-05,144.0,kb/d
 primary,Nigeria,Africa,Crude oil,Imports,2026-06,68.0,kb/d
 primary,Nigeria,Africa,Crude oil,Imports,2026-07,100.0,kb/d
 primary,Nigeria,Africa,Crude oil,Imports,2026-08,131.0,kb/d
-primary,Nigeria,Africa,Crude oil,Imports,2026-09,,kb/d
+primary,Nigeria,Africa,Crude oil,Imports,2026-09,85.0,kb/d
+primary,Nigeria,Africa,Crude oil,Imports,2026-10,122.0,kb/d
 primary,Norway,Europe,Crude oil,Imports,2002-01,17.3961,kb/d
 primary,Norway,Europe,Crude oil,Imports,2002-02,6.42,kb/d
 primary,Norway,Europe,Crude oil,Imports,2002-03,0.0,kb/d
@@ -10210,7 +10241,8 @@ primary,Norway,Europe,Crude oil,Imports,2026-05,0.7132,kb/d
 primary,Norway,Europe,Crude oil,Imports,2026-06,45.4483,kb/d
 primary,Norway,Europe,Crude oil,Imports,2026-07,22.11,kb/d
 primary,Norway,Europe,Crude oil,Imports,2026-08,43.9823,kb/d
-primary,Norway,Europe,Crude oil,Imports,2026-09,56.5033,kb/d
+primary,Norway,Europe,Crude oil,Imports,2026-09,64.119,kb/d
+primary,Norway,Europe,Crude oil,Imports,2026-10,46.3597,kb/d
 primary,Russian Federation,Europe,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Russian Federation,Europe,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Russian Federation,Europe,Crude oil,Imports,2002-03,0.0,kb/d
@@ -10508,6 +10540,7 @@ primary,Russian Federation,Europe,Crude oil,Imports,2026-06,,kb/d
 primary,Russian Federation,Europe,Crude oil,Imports,2026-07,,kb/d
 primary,Russian Federation,Europe,Crude oil,Imports,2026-08,,kb/d
 primary,Russian Federation,Europe,Crude oil,Imports,2026-09,,kb/d
+primary,Russian Federation,Europe,Crude oil,Imports,2026-10,,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Imports,2002-01,0.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Imports,2002-02,0.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Imports,2002-03,0.0,kb/d
@@ -10805,6 +10838,7 @@ primary,Saudi Arabia,Middle East,Crude oil,Imports,2026-06,0.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Imports,2026-07,42.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Imports,2026-08,67.7097,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Imports,2026-09,109.9,kb/d
+primary,Saudi Arabia,Middle East,Crude oil,Imports,2026-10,147.2903,kb/d
 primary,United States of America,North America,Crude oil,Imports,2002-01,8708.5484,kb/d
 primary,United States of America,North America,Crude oil,Imports,2002-02,8753.3571,kb/d
 primary,United States of America,North America,Crude oil,Imports,2002-03,8799.3871,kb/d
@@ -11101,7 +11135,8 @@ primary,United States of America,North America,Crude oil,Imports,2026-05,5953.22
 primary,United States of America,North America,Crude oil,Imports,2026-06,6043.7,kb/d
 primary,United States of America,North America,Crude oil,Imports,2026-07,6224.0968,kb/d
 primary,United States of America,North America,Crude oil,Imports,2026-08,6594.1935,kb/d
-primary,United States of America,North America,Crude oil,Imports,2026-09,6398.0,kb/d
+primary,United States of America,North America,Crude oil,Imports,2026-09,6351.0667,kb/d
+primary,United States of America,North America,Crude oil,Imports,2026-10,6197.4194,kb/d
 primary,Venezuela,South America,Crude oil,Imports,2002-01,,kb/d
 primary,Venezuela,South America,Crude oil,Imports,2002-02,,kb/d
 primary,Venezuela,South America,Crude oil,Imports,2002-03,,kb/d
@@ -11399,6 +11434,7 @@ primary,Venezuela,South America,Crude oil,Imports,2026-06,0.0,kb/d
 primary,Venezuela,South America,Crude oil,Imports,2026-07,0.0,kb/d
 primary,Venezuela,South America,Crude oil,Imports,2026-08,0.0,kb/d
 primary,Venezuela,South America,Crude oil,Imports,2026-09,0.0,kb/d
+primary,Venezuela,South America,Crude oil,Imports,2026-10,0.0,kb/d
 primary,Algeria,Africa,Crude oil,Production,2002-01,699.0,kb/d
 primary,Algeria,Africa,Crude oil,Production,2002-02,699.0,kb/d
 primary,Algeria,Africa,Crude oil,Production,2002-03,699.0,kb/d
@@ -11696,6 +11732,7 @@ primary,Algeria,Africa,Crude oil,Production,2026-06,990.0,kb/d
 primary,Algeria,Africa,Crude oil,Production,2026-07,995.0,kb/d
 primary,Algeria,Africa,Crude oil,Production,2026-08,1000.0,kb/d
 primary,Algeria,Africa,Crude oil,Production,2026-09,1007.0,kb/d
+primary,Algeria,Africa,Crude oil,Production,2026-10,1009.0,kb/d
 primary,Angola,Africa,Crude oil,Production,2007-01,1583.0,kb/d
 primary,Angola,Africa,Crude oil,Production,2007-02,1638.0,kb/d
 primary,Angola,Africa,Crude oil,Production,2007-03,1658.0,kb/d
@@ -11933,6 +11970,7 @@ primary,Angola,Africa,Crude oil,Production,2026-06,,kb/d
 primary,Angola,Africa,Crude oil,Production,2026-07,,kb/d
 primary,Angola,Africa,Crude oil,Production,2026-08,,kb/d
 primary,Angola,Africa,Crude oil,Production,2026-09,,kb/d
+primary,Angola,Africa,Crude oil,Production,2026-10,,kb/d
 primary,Brazil,South America,Crude oil,Production,2002-01,1445.9677,kb/d
 primary,Brazil,South America,Crude oil,Production,2002-02,1439.25,kb/d
 primary,Brazil,South America,Crude oil,Production,2002-03,1460.9355,kb/d
@@ -12511,7 +12549,7 @@ primary,Canada,North America,Crude oil,Production,2025-03,4275.111,kb/d
 primary,Canada,North America,Crude oil,Production,2025-04,4064.598,kb/d
 primary,Canada,North America,Crude oil,Production,2025-05,4187.3297,kb/d
 primary,Canada,North America,Crude oil,Production,2025-06,4071.06,kb/d
-primary,Canada,North America,Crude oil,Production,2025-07,4181.771,kb/d
+primary,Canada,North America,Crude oil,Production,2025-07,4267.0045,kb/d
 primary,Canada,North America,Crude oil,Production,2025-08,4253.1077,kb/d
 primary,Canada,North America,Crude oil,Production,2025-09,4292.922,kb/d
 primary,Canada,North America,Crude oil,Production,2025-10,4191.9619,kb/d
@@ -12524,8 +12562,9 @@ primary,Canada,North America,Crude oil,Production,2026-04,4235.0033,kb/d
 primary,Canada,North America,Crude oil,Production,2026-05,4308.4632,kb/d
 primary,Canada,North America,Crude oil,Production,2026-06,4247.9273,kb/d
 primary,Canada,North America,Crude oil,Production,2026-07,4361.7342,kb/d
-primary,Canada,North America,Crude oil,Production,2026-08,4353.6277,kb/d
-primary,Canada,North America,Crude oil,Production,2026-09,4417.6147,kb/d
+primary,Canada,North America,Crude oil,Production,2026-08,4370.0723,kb/d
+primary,Canada,North America,Crude oil,Production,2026-09,4405.8873,kb/d
+primary,Canada,North America,Crude oil,Production,2026-10,4411.2994,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2002-01,3310.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2002-02,3227.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2002-03,3222.0,kb/d
@@ -12823,6 +12862,7 @@ primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2026-06,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2026-07,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2026-08,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2026-09,,kb/d
+primary,Iran (Islamic Rep.),Middle East,Crude oil,Production,2026-10,,kb/d
 primary,Kuwait,Middle East,Crude oil,Production,2002-01,1750.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Production,2002-02,1740.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Production,2002-03,1742.0,kb/d
@@ -13120,6 +13160,7 @@ primary,Kuwait,Middle East,Crude oil,Production,2026-06,1650.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Production,2026-07,1971.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Production,2026-08,1988.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Production,2026-09,1774.0,kb/d
+primary,Kuwait,Middle East,Crude oil,Production,2026-10,2100.0,kb/d
 primary,Libya,Africa,Crude oil,Production,2002-01,1200.0,kb/d
 primary,Libya,Africa,Crude oil,Production,2002-02,1200.0,kb/d
 primary,Libya,Africa,Crude oil,Production,2002-03,1200.0,kb/d
@@ -13417,6 +13458,7 @@ primary,Libya,Africa,Crude oil,Production,2026-06,1394.0,kb/d
 primary,Libya,Africa,Crude oil,Production,2026-07,1391.0,kb/d
 primary,Libya,Africa,Crude oil,Production,2026-08,1397.0,kb/d
 primary,Libya,Africa,Crude oil,Production,2026-09,,kb/d
+primary,Libya,Africa,Crude oil,Production,2026-10,,kb/d
 primary,Nigeria,Africa,Crude oil,Production,2002-01,1784.0,kb/d
 primary,Nigeria,Africa,Crude oil,Production,2002-02,1658.0,kb/d
 primary,Nigeria,Africa,Crude oil,Production,2002-03,1729.0,kb/d
@@ -13713,7 +13755,8 @@ primary,Nigeria,Africa,Crude oil,Production,2026-05,1530.0,kb/d
 primary,Nigeria,Africa,Crude oil,Production,2026-06,1555.0,kb/d
 primary,Nigeria,Africa,Crude oil,Production,2026-07,1505.0,kb/d
 primary,Nigeria,Africa,Crude oil,Production,2026-08,1500.0,kb/d
-primary,Nigeria,Africa,Crude oil,Production,2026-09,,kb/d
+primary,Nigeria,Africa,Crude oil,Production,2026-09,1534.0,kb/d
+primary,Nigeria,Africa,Crude oil,Production,2026-10,1513.0,kb/d
 primary,Norway,Europe,Crude oil,Production,2002-01,3226.0155,kb/d
 primary,Norway,Europe,Crude oil,Production,2002-02,3282.225,kb/d
 primary,Norway,Europe,Crude oil,Production,2002-03,2892.8313,kb/d
@@ -14010,7 +14053,8 @@ primary,Norway,Europe,Crude oil,Production,2026-05,1753.3848,kb/d
 primary,Norway,Europe,Crude oil,Production,2026-06,1872.7497,kb/d
 primary,Norway,Europe,Crude oil,Production,2026-07,1830.2177,kb/d
 primary,Norway,Europe,Crude oil,Production,2026-08,1923.7219,kb/d
-primary,Norway,Europe,Crude oil,Production,2026-09,1967.623,kb/d
+primary,Norway,Europe,Crude oil,Production,2026-09,1741.6747,kb/d
+primary,Norway,Europe,Crude oil,Production,2026-10,1855.5871,kb/d
 primary,Russian Federation,Europe,Crude oil,Production,2002-01,7001.0161,kb/d
 primary,Russian Federation,Europe,Crude oil,Production,2002-02,7094.25,kb/d
 primary,Russian Federation,Europe,Crude oil,Production,2002-03,7143.4097,kb/d
@@ -14308,6 +14352,7 @@ primary,Russian Federation,Europe,Crude oil,Production,2026-06,,kb/d
 primary,Russian Federation,Europe,Crude oil,Production,2026-07,,kb/d
 primary,Russian Federation,Europe,Crude oil,Production,2026-08,,kb/d
 primary,Russian Federation,Europe,Crude oil,Production,2026-09,,kb/d
+primary,Russian Federation,Europe,Crude oil,Production,2026-10,,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Production,2002-01,7150.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Production,2002-02,7071.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Production,2002-03,7096.0,kb/d
@@ -14605,6 +14650,7 @@ primary,Saudi Arabia,Middle East,Crude oil,Production,2026-06,7122.3,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Production,2026-07,8135.0968,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Production,2026-08,6237.9032,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Production,2026-09,8372.1,kb/d
+primary,Saudi Arabia,Middle East,Crude oil,Production,2026-10,10562.7097,kb/d
 primary,United States of America,North America,Crude oil,Production,2002-01,5847.5806,kb/d
 primary,United States of America,North America,Crude oil,Production,2002-02,5871.3571,kb/d
 primary,United States of America,North America,Crude oil,Production,2002-03,5883.4516,kb/d
@@ -14901,7 +14947,8 @@ primary,United States of America,North America,Crude oil,Production,2026-05,1371
 primary,United States of America,North America,Crude oil,Production,2026-06,13791.9333,kb/d
 primary,United States of America,North America,Crude oil,Production,2026-07,13947.5806,kb/d
 primary,United States of America,North America,Crude oil,Production,2026-08,13964.6774,kb/d
-primary,United States of America,North America,Crude oil,Production,2026-09,13952.7,kb/d
+primary,United States of America,North America,Crude oil,Production,2026-09,13991.1333,kb/d
+primary,United States of America,North America,Crude oil,Production,2026-10,13761.4839,kb/d
 primary,Venezuela,South America,Crude oil,Production,2002-01,3308.0,kb/d
 primary,Venezuela,South America,Crude oil,Production,2002-02,3213.0,kb/d
 primary,Venezuela,South America,Crude oil,Production,2002-03,3095.0,kb/d
@@ -15199,6 +15246,7 @@ primary,Venezuela,South America,Crude oil,Production,2026-06,1187.0,kb/d
 primary,Venezuela,South America,Crude oil,Production,2026-07,1200.0,kb/d
 primary,Venezuela,South America,Crude oil,Production,2026-08,1201.0,kb/d
 primary,Venezuela,South America,Crude oil,Production,2026-09,1206.0,kb/d
+primary,Venezuela,South America,Crude oil,Production,2026-10,1224.0,kb/d
 primary,Algeria,Africa,Crude oil,Refinery intake,2002-01,365.0,kb/d
 primary,Algeria,Africa,Crude oil,Refinery intake,2002-02,404.0,kb/d
 primary,Algeria,Africa,Crude oil,Refinery intake,2002-03,365.0,kb/d
@@ -15496,6 +15544,7 @@ primary,Algeria,Africa,Crude oil,Refinery intake,2026-06,584.0,kb/d
 primary,Algeria,Africa,Crude oil,Refinery intake,2026-07,541.0,kb/d
 primary,Algeria,Africa,Crude oil,Refinery intake,2026-08,546.0,kb/d
 primary,Algeria,Africa,Crude oil,Refinery intake,2026-09,587.0,kb/d
+primary,Algeria,Africa,Crude oil,Refinery intake,2026-10,596.0,kb/d
 primary,Angola,Africa,Crude oil,Refinery intake,2007-01,45.0,kb/d
 primary,Angola,Africa,Crude oil,Refinery intake,2007-02,39.0,kb/d
 primary,Angola,Africa,Crude oil,Refinery intake,2007-03,40.0,kb/d
@@ -15733,6 +15782,7 @@ primary,Angola,Africa,Crude oil,Refinery intake,2026-06,,kb/d
 primary,Angola,Africa,Crude oil,Refinery intake,2026-07,,kb/d
 primary,Angola,Africa,Crude oil,Refinery intake,2026-08,,kb/d
 primary,Angola,Africa,Crude oil,Refinery intake,2026-09,,kb/d
+primary,Angola,Africa,Crude oil,Refinery intake,2026-10,,kb/d
 primary,Brazil,South America,Crude oil,Refinery intake,2002-01,1591.0968,kb/d
 primary,Brazil,South America,Crude oil,Refinery intake,2002-02,1651.3214,kb/d
 primary,Brazil,South America,Crude oil,Refinery intake,2002-03,1696.1935,kb/d
@@ -16325,7 +16375,8 @@ primary,Canada,North America,Crude oil,Refinery intake,2026-05,1147.98,kb/d
 primary,Canada,North America,Crude oil,Refinery intake,2026-06,1192.2627,kb/d
 primary,Canada,North America,Crude oil,Refinery intake,2026-07,1254.6497,kb/d
 primary,Canada,North America,Crude oil,Refinery intake,2026-08,1287.0232,kb/d
-primary,Canada,North America,Crude oil,Refinery intake,2026-09,1195.1507,kb/d
+primary,Canada,North America,Crude oil,Refinery intake,2026-09,1138.594,kb/d
+primary,Canada,North America,Crude oil,Refinery intake,2026-10,1152.6381,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2002-01,1360.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2002-02,1355.0,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2002-03,1341.0,kb/d
@@ -16623,6 +16674,7 @@ primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2026-06,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2026-07,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2026-08,,kb/d
 primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2026-09,,kb/d
+primary,Iran (Islamic Rep.),Middle East,Crude oil,Refinery intake,2026-10,,kb/d
 primary,Kuwait,Middle East,Crude oil,Refinery intake,2002-01,666.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Refinery intake,2002-02,620.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Refinery intake,2002-03,641.0,kb/d
@@ -16920,6 +16972,7 @@ primary,Kuwait,Middle East,Crude oil,Refinery intake,2026-06,622.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Refinery intake,2026-07,648.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Refinery intake,2026-08,830.0,kb/d
 primary,Kuwait,Middle East,Crude oil,Refinery intake,2026-09,668.0,kb/d
+primary,Kuwait,Middle East,Crude oil,Refinery intake,2026-10,843.0,kb/d
 primary,Libya,Africa,Crude oil,Refinery intake,2002-01,310.0,kb/d
 primary,Libya,Africa,Crude oil,Refinery intake,2002-02,310.0,kb/d
 primary,Libya,Africa,Crude oil,Refinery intake,2002-03,300.0,kb/d
@@ -17217,6 +17270,7 @@ primary,Libya,Africa,Crude oil,Refinery intake,2026-06,135.0,kb/d
 primary,Libya,Africa,Crude oil,Refinery intake,2026-07,102.0,kb/d
 primary,Libya,Africa,Crude oil,Refinery intake,2026-08,114.0,kb/d
 primary,Libya,Africa,Crude oil,Refinery intake,2026-09,,kb/d
+primary,Libya,Africa,Crude oil,Refinery intake,2026-10,,kb/d
 primary,Nigeria,Africa,Crude oil,Refinery intake,2002-01,162.0,kb/d
 primary,Nigeria,Africa,Crude oil,Refinery intake,2002-02,385.0,kb/d
 primary,Nigeria,Africa,Crude oil,Refinery intake,2002-03,347.0,kb/d
@@ -17513,7 +17567,8 @@ primary,Nigeria,Africa,Crude oil,Refinery intake,2026-05,652.0,kb/d
 primary,Nigeria,Africa,Crude oil,Refinery intake,2026-06,650.0,kb/d
 primary,Nigeria,Africa,Crude oil,Refinery intake,2026-07,472.0,kb/d
 primary,Nigeria,Africa,Crude oil,Refinery intake,2026-08,689.0,kb/d
-primary,Nigeria,Africa,Crude oil,Refinery intake,2026-09,,kb/d
+primary,Nigeria,Africa,Crude oil,Refinery intake,2026-09,701.0,kb/d
+primary,Nigeria,Africa,Crude oil,Refinery intake,2026-10,709.0,kb/d
 primary,Norway,Europe,Crude oil,Refinery intake,2002-01,279.3045,kb/d
 primary,Norway,Europe,Crude oil,Refinery intake,2002-02,280.0725,kb/d
 primary,Norway,Europe,Crude oil,Refinery intake,2002-03,265.5326,kb/d
@@ -17811,6 +17866,7 @@ primary,Norway,Europe,Crude oil,Refinery intake,2026-06,209.9697,kb/d
 primary,Norway,Europe,Crude oil,Refinery intake,2026-07,217.4516,kb/d
 primary,Norway,Europe,Crude oil,Refinery intake,2026-08,217.6932,kb/d
 primary,Norway,Europe,Crude oil,Refinery intake,2026-09,207.2233,kb/d
+primary,Norway,Europe,Crude oil,Refinery intake,2026-10,214.3106,kb/d
 primary,Russian Federation,Europe,Crude oil,Refinery intake,2002-01,3607.3032,kb/d
 primary,Russian Federation,Europe,Crude oil,Refinery intake,2002-02,3783.0857,kb/d
 primary,Russian Federation,Europe,Crude oil,Refinery intake,2002-03,3678.5,kb/d
@@ -18108,6 +18164,7 @@ primary,Russian Federation,Europe,Crude oil,Refinery intake,2026-06,,kb/d
 primary,Russian Federation,Europe,Crude oil,Refinery intake,2026-07,,kb/d
 primary,Russian Federation,Europe,Crude oil,Refinery intake,2026-08,,kb/d
 primary,Russian Federation,Europe,Crude oil,Refinery intake,2026-09,,kb/d
+primary,Russian Federation,Europe,Crude oil,Refinery intake,2026-10,,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2002-01,1438.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2002-02,1553.0,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2002-03,1532.0,kb/d
@@ -18405,6 +18462,7 @@ primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2026-06,2497.9,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2026-07,2477.8065,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2026-08,2297.0968,kb/d
 primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2026-09,2284.8,kb/d
+primary,Saudi Arabia,Middle East,Crude oil,Refinery intake,2026-10,2436.0968,kb/d
 primary,United States of America,North America,Crude oil,Refinery intake,2002-01,14486.871,kb/d
 primary,United States of America,North America,Crude oil,Refinery intake,2002-02,14306.1071,kb/d
 primary,United States of America,North America,Crude oil,Refinery intake,2002-03,14525.7419,kb/d
@@ -18701,7 +18759,8 @@ primary,United States of America,North America,Crude oil,Refinery intake,2026-05
 primary,United States of America,North America,Crude oil,Refinery intake,2026-06,17200.2667,kb/d
 primary,United States of America,North America,Crude oil,Refinery intake,2026-07,17230.0968,kb/d
 primary,United States of America,North America,Crude oil,Refinery intake,2026-08,17525.6774,kb/d
-primary,United States of America,North America,Crude oil,Refinery intake,2026-09,16813.9667,kb/d
+primary,United States of America,North America,Crude oil,Refinery intake,2026-09,16788.2667,kb/d
+primary,United States of America,North America,Crude oil,Refinery intake,2026-10,16650.7742,kb/d
 primary,Venezuela,South America,Crude oil,Refinery intake,2002-01,,kb/d
 primary,Venezuela,South America,Crude oil,Refinery intake,2002-02,,kb/d
 primary,Venezuela,South America,Crude oil,Refinery intake,2002-03,,kb/d
@@ -18999,6 +19058,7 @@ primary,Venezuela,South America,Crude oil,Refinery intake,2026-06,0.0,kb/d
 primary,Venezuela,South America,Crude oil,Refinery intake,2026-07,0.0,kb/d
 primary,Venezuela,South America,Crude oil,Refinery intake,2026-08,0.0,kb/d
 primary,Venezuela,South America,Crude oil,Refinery intake,2026-09,0.0,kb/d
+primary,Venezuela,South America,Crude oil,Refinery intake,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Demand,2002-01,46.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Demand,2002-02,51.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Demand,2002-03,50.0,kb/d
@@ -19296,6 +19356,7 @@ secondary,Algeria,Africa,Gas/diesel oil,Demand,2026-06,226.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Demand,2026-07,230.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Demand,2026-08,237.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Demand,2026-09,238.0,kb/d
+secondary,Algeria,Africa,Gas/diesel oil,Demand,2026-10,235.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Demand,2007-01,6.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Demand,2007-02,11.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Demand,2007-03,10.0,kb/d
@@ -19533,6 +19594,7 @@ secondary,Angola,Africa,Gas/diesel oil,Demand,2026-06,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Demand,2026-07,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Demand,2026-08,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Demand,2026-09,,kb/d
+secondary,Angola,Africa,Gas/diesel oil,Demand,2026-10,,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Demand,2002-01,616.3548,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Demand,2002-02,643.3571,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Demand,2002-03,691.4516,kb/d
@@ -20124,8 +20186,9 @@ secondary,Canada,North America,Gas/diesel oil,Demand,2026-04,553.2833,kb/d
 secondary,Canada,North America,Gas/diesel oil,Demand,2026-05,606.9071,kb/d
 secondary,Canada,North America,Gas/diesel oil,Demand,2026-06,589.0913,kb/d
 secondary,Canada,North America,Gas/diesel oil,Demand,2026-07,546.2645,kb/d
-secondary,Canada,North America,Gas/diesel oil,Demand,2026-08,593.1903,kb/d
-secondary,Canada,North America,Gas/diesel oil,Demand,2026-09,592.5727,kb/d
+secondary,Canada,North America,Gas/diesel oil,Demand,2026-08,599.9284,kb/d
+secondary,Canada,North America,Gas/diesel oil,Demand,2026-09,641.56,kb/d
+secondary,Canada,North America,Gas/diesel oil,Demand,2026-10,672.6032,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2002-01,371.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2002-02,367.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2002-03,363.0,kb/d
@@ -20423,6 +20486,7 @@ secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2026-06,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Demand,2026-10,,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2002-01,12.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2002-02,12.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2002-03,10.0,kb/d
@@ -20720,6 +20784,7 @@ secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2026-06,72.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2026-07,97.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2026-08,70.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2026-09,67.0,kb/d
+secondary,Kuwait,Middle East,Gas/diesel oil,Demand,2026-10,51.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Demand,2002-01,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Demand,2002-02,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Demand,2002-03,0.0,kb/d
@@ -21017,6 +21082,7 @@ secondary,Libya,Africa,Gas/diesel oil,Demand,2026-06,186.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Demand,2026-07,159.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Demand,2026-08,156.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Demand,2026-09,,kb/d
+secondary,Libya,Africa,Gas/diesel oil,Demand,2026-10,,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Demand,2002-01,,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Demand,2002-02,,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Demand,2002-03,,kb/d
@@ -21313,7 +21379,8 @@ secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-05,88.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-06,94.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-07,27.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-08,122.0,kb/d
-secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-09,,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-09,179.0,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Demand,2026-10,119.0,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Demand,2002-01,82.5413,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Demand,2002-02,86.3229,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Demand,2002-03,79.1723,kb/d
@@ -21611,6 +21678,7 @@ secondary,Norway,Europe,Gas/diesel oil,Demand,2026-06,91.2607,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Demand,2026-07,78.691,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Demand,2026-08,93.8516,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Demand,2026-09,74.1027,kb/d
+secondary,Norway,Europe,Gas/diesel oil,Demand,2026-10,76.2845,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2002-01,577.6258,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2002-02,532.8571,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2002-03,385.0839,kb/d
@@ -21908,6 +21976,7 @@ secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2026-06,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2026-07,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2026-08,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2026-09,,kb/d
+secondary,Russian Federation,Europe,Gas/diesel oil,Demand,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2002-01,357.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2002-02,376.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2002-03,353.0,kb/d
@@ -22205,6 +22274,7 @@ secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2026-06,625.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2026-07,632.1935,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2026-08,680.3871,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2026-09,649.5,kb/d
+secondary,Saudi Arabia,Middle East,Gas/diesel oil,Demand,2026-10,639.1935,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Demand,2002-01,4018.5806,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Demand,2002-02,3788.2143,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Demand,2002-03,3852.6452,kb/d
@@ -22501,7 +22571,8 @@ secondary,United States of America,North America,Gas/diesel oil,Demand,2026-05,3
 secondary,United States of America,North America,Gas/diesel oil,Demand,2026-06,4156.2333,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Demand,2026-07,4037.3226,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Demand,2026-08,4004.9677,kb/d
-secondary,United States of America,North America,Gas/diesel oil,Demand,2026-09,3763.4667,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Demand,2026-09,4169.4,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Demand,2026-10,4108.9032,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Demand,2002-01,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Demand,2002-02,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Demand,2002-03,,kb/d
@@ -22799,6 +22870,7 @@ secondary,Venezuela,South America,Gas/diesel oil,Demand,2026-06,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Demand,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Demand,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Demand,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Gas/diesel oil,Demand,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Exports,2002-01,13.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Exports,2002-02,18.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Exports,2002-03,15.0,kb/d
@@ -23096,6 +23168,7 @@ secondary,Algeria,Africa,Gas/diesel oil,Exports,2026-06,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Exports,2026-07,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Exports,2026-08,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Exports,2026-09,0.0,kb/d
+secondary,Algeria,Africa,Gas/diesel oil,Exports,2026-10,0.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Exports,2007-01,0.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Exports,2007-02,1.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Exports,2007-03,0.0,kb/d
@@ -23333,6 +23406,7 @@ secondary,Angola,Africa,Gas/diesel oil,Exports,2026-06,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Exports,2026-07,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Exports,2026-08,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Exports,2026-09,,kb/d
+secondary,Angola,Africa,Gas/diesel oil,Exports,2026-10,,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Exports,2002-01,0.0,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Exports,2002-02,0.0,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Exports,2002-03,0.0,kb/d
@@ -23925,7 +23999,8 @@ secondary,Canada,North America,Gas/diesel oil,Exports,2026-05,225.4845,kb/d
 secondary,Canada,North America,Gas/diesel oil,Exports,2026-06,192.468,kb/d
 secondary,Canada,North America,Gas/diesel oil,Exports,2026-07,201.9013,kb/d
 secondary,Canada,North America,Gas/diesel oil,Exports,2026-08,223.5594,kb/d
-secondary,Canada,North America,Gas/diesel oil,Exports,2026-09,231.0113,kb/d
+secondary,Canada,North America,Gas/diesel oil,Exports,2026-09,182.024,kb/d
+secondary,Canada,North America,Gas/diesel oil,Exports,2026-10,176.1523,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2002-01,0.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2002-02,0.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2002-03,0.0,kb/d
@@ -24223,6 +24298,7 @@ secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2026-06,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Exports,2026-10,,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2002-01,232.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2002-02,178.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2002-03,222.0,kb/d
@@ -24520,6 +24596,7 @@ secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2026-06,193.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2026-07,224.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2026-08,273.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2026-09,270.0,kb/d
+secondary,Kuwait,Middle East,Gas/diesel oil,Exports,2026-10,282.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Exports,2002-01,20.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Exports,2002-02,18.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Exports,2002-03,20.0,kb/d
@@ -24817,6 +24894,7 @@ secondary,Libya,Africa,Gas/diesel oil,Exports,2026-06,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Exports,2026-07,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Exports,2026-08,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Exports,2026-09,,kb/d
+secondary,Libya,Africa,Gas/diesel oil,Exports,2026-10,,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Exports,2002-01,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Exports,2002-02,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Exports,2002-03,0.0,kb/d
@@ -25113,7 +25191,8 @@ secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-05,41.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-06,60.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-07,69.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-08,48.0,kb/d
-secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-09,,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-09,0.0,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Exports,2026-10,91.0,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Exports,2002-01,65.9368,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Exports,2002-02,26.6429,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Exports,2002-03,46.6852,kb/d
@@ -25411,6 +25490,7 @@ secondary,Norway,Europe,Gas/diesel oil,Exports,2026-06,59.68,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Exports,2026-07,38.9845,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Exports,2026-08,48.129,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Exports,2026-09,48.2413,kb/d
+secondary,Norway,Europe,Gas/diesel oil,Exports,2026-10,48.3697,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2002-01,505.4226,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2002-02,559.575,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2002-03,697.9645,kb/d
@@ -25708,6 +25788,7 @@ secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2026-06,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2026-07,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2026-08,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2026-09,,kb/d
+secondary,Russian Federation,Europe,Gas/diesel oil,Exports,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2002-01,53.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2002-02,91.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2002-03,60.0,kb/d
@@ -26005,6 +26086,7 @@ secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2026-06,486.9,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2026-07,446.0968,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2026-08,429.0968,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2026-09,453.4,kb/d
+secondary,Saudi Arabia,Middle East,Gas/diesel oil,Exports,2026-10,557.6129,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Exports,2002-01,109.4194,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Exports,2002-02,279.2143,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Exports,2002-03,67.4194,kb/d
@@ -26301,7 +26383,8 @@ secondary,United States of America,North America,Gas/diesel oil,Exports,2026-05,
 secondary,United States of America,North America,Gas/diesel oil,Exports,2026-06,1393.5,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Exports,2026-07,1711.1613,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Exports,2026-08,1697.129,kb/d
-secondary,United States of America,North America,Gas/diesel oil,Exports,2026-09,1552.3333,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Exports,2026-09,1528.3333,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Exports,2026-10,1356.4839,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Exports,2002-01,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Exports,2002-02,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Exports,2002-03,,kb/d
@@ -26599,6 +26682,7 @@ secondary,Venezuela,South America,Gas/diesel oil,Exports,2026-06,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Exports,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Exports,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Exports,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Gas/diesel oil,Exports,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -26896,6 +26980,7 @@ secondary,Algeria,Africa,Gas/diesel oil,Imports,2026-06,30.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Imports,2026-07,31.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Imports,2026-08,35.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Imports,2026-09,43.0,kb/d
+secondary,Algeria,Africa,Gas/diesel oil,Imports,2026-10,28.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Imports,2007-01,9.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Imports,2007-02,35.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Imports,2007-03,14.0,kb/d
@@ -27133,6 +27218,7 @@ secondary,Angola,Africa,Gas/diesel oil,Imports,2026-06,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Imports,2026-07,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Imports,2026-08,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Imports,2026-09,,kb/d
+secondary,Angola,Africa,Gas/diesel oil,Imports,2026-10,,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Imports,2002-01,60.5806,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Imports,2002-02,74.7857,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Imports,2002-03,98.3548,kb/d
@@ -27725,7 +27811,8 @@ secondary,Canada,North America,Gas/diesel oil,Imports,2026-05,11.7916,kb/d
 secondary,Canada,North America,Gas/diesel oil,Imports,2026-06,11.19,kb/d
 secondary,Canada,North America,Gas/diesel oil,Imports,2026-07,27.9148,kb/d
 secondary,Canada,North America,Gas/diesel oil,Imports,2026-08,17.3265,kb/d
-secondary,Canada,North America,Gas/diesel oil,Imports,2026-09,17.904,kb/d
+secondary,Canada,North America,Gas/diesel oil,Imports,2026-09,41.5273,kb/d
+secondary,Canada,North America,Gas/diesel oil,Imports,2026-10,40.1877,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -28023,6 +28110,7 @@ secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2026-06,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Imports,2026-10,,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -28320,6 +28408,7 @@ secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2026-06,0.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2026-07,0.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2026-08,0.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2026-09,0.0,kb/d
+secondary,Kuwait,Middle East,Gas/diesel oil,Imports,2026-10,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -28617,6 +28706,7 @@ secondary,Libya,Africa,Gas/diesel oil,Imports,2026-06,144.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Imports,2026-07,125.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Imports,2026-08,120.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Imports,2026-09,,kb/d
+secondary,Libya,Africa,Gas/diesel oil,Imports,2026-10,,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -28913,7 +29003,8 @@ secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-05,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-06,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-07,0.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-08,8.0,kb/d
-secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-09,,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-09,4.0,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Imports,2026-10,40.0,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Imports,2002-01,11.0697,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Imports,2002-02,6.3943,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Imports,2002-03,8.1819,kb/d
@@ -29210,7 +29301,8 @@ secondary,Norway,Europe,Gas/diesel oil,Imports,2026-05,49.5729,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Imports,2026-06,41.2787,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Imports,2026-07,56.5516,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Imports,2026-08,26.471,kb/d
-secondary,Norway,Europe,Gas/diesel oil,Imports,2026-09,73.854,kb/d
+secondary,Norway,Europe,Gas/diesel oil,Imports,2026-09,74.6,kb/d
+secondary,Norway,Europe,Gas/diesel oil,Imports,2026-10,46.4445,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -29508,6 +29600,7 @@ secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2026-06,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2026-07,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2026-08,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2026-09,,kb/d
+secondary,Russian Federation,Europe,Gas/diesel oil,Imports,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2002-01,0.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2002-02,0.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2002-03,0.0,kb/d
@@ -29805,6 +29898,7 @@ secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2026-06,17.8,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2026-07,0.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2026-08,41.7097,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2026-09,60.5,kb/d
+secondary,Saudi Arabia,Middle East,Gas/diesel oil,Imports,2026-10,52.9032,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Imports,2002-01,298.0323,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Imports,2002-02,247.8929,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Imports,2002-03,234.2903,kb/d
@@ -30101,7 +30195,8 @@ secondary,United States of America,North America,Gas/diesel oil,Imports,2026-05,
 secondary,United States of America,North America,Gas/diesel oil,Imports,2026-06,129.7667,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Imports,2026-07,146.871,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Imports,2026-08,141.4194,kb/d
-secondary,United States of America,North America,Gas/diesel oil,Imports,2026-09,124.2667,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Imports,2026-09,159.0333,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Imports,2026-10,131.4839,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Imports,2002-01,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Imports,2002-02,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Imports,2002-03,,kb/d
@@ -30399,6 +30494,7 @@ secondary,Venezuela,South America,Gas/diesel oil,Imports,2026-06,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Imports,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Imports,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Imports,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Gas/diesel oil,Imports,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2002-01,76.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2002-02,72.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2002-03,89.0,kb/d
@@ -30696,6 +30792,7 @@ secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2026-06,218.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2026-07,189.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2026-08,200.0,kb/d
 secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2026-09,216.0,kb/d
+secondary,Algeria,Africa,Gas/diesel oil,Refinery output,2026-10,208.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Refinery output,2007-01,12.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Refinery output,2007-02,10.0,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Refinery output,2007-03,11.0,kb/d
@@ -30933,6 +31030,7 @@ secondary,Angola,Africa,Gas/diesel oil,Refinery output,2026-06,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Refinery output,2026-07,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Refinery output,2026-08,,kb/d
 secondary,Angola,Africa,Gas/diesel oil,Refinery output,2026-09,,kb/d
+secondary,Angola,Africa,Gas/diesel oil,Refinery output,2026-10,,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Refinery output,2002-01,533.2258,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Refinery output,2002-02,567.75,kb/d
 secondary,Brazil,South America,Gas/diesel oil,Refinery output,2002-03,594.7097,kb/d
@@ -31525,7 +31623,8 @@ secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-05,660.3303,k
 secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-06,673.3893,kb/d
 secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-07,617.7361,kb/d
 secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-08,667.309,kb/d
-secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-09,666.178,kb/d
+secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-09,665.9293,kb/d
+secondary,Canada,North America,Gas/diesel oil,Refinery output,2026-10,726.2671,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2002-01,371.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2002-02,367.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2002-03,363.0,kb/d
@@ -31823,6 +31922,7 @@ secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2026-06
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Gas/diesel oil,Refinery output,2026-10,,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2002-01,242.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2002-02,203.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2002-03,224.0,kb/d
@@ -32120,6 +32220,7 @@ secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2026-06,213.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2026-07,218.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2026-08,240.0,kb/d
 secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2026-09,180.0,kb/d
+secondary,Kuwait,Middle East,Gas/diesel oil,Refinery output,2026-10,219.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Refinery output,2002-01,75.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Refinery output,2002-02,75.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Refinery output,2002-03,72.0,kb/d
@@ -32417,6 +32518,7 @@ secondary,Libya,Africa,Gas/diesel oil,Refinery output,2026-06,35.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Refinery output,2026-07,25.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Refinery output,2026-08,29.0,kb/d
 secondary,Libya,Africa,Gas/diesel oil,Refinery output,2026-09,,kb/d
+secondary,Libya,Africa,Gas/diesel oil,Refinery output,2026-10,,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2002-01,53.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2002-02,56.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2002-03,47.0,kb/d
@@ -32713,7 +32815,8 @@ secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-05,158.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-06,165.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-07,127.0,kb/d
 secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-08,172.0,kb/d
-secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-09,,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-09,157.0,kb/d
+secondary,Nigeria,Africa,Gas/diesel oil,Refinery output,2026-10,168.0,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Refinery output,2002-01,132.1142,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Refinery output,2002-02,135.8786,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Refinery output,2002-03,132.8361,kb/d
@@ -33011,6 +33114,7 @@ secondary,Norway,Europe,Gas/diesel oil,Refinery output,2026-06,82.806,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Refinery output,2026-07,83.5039,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Refinery output,2026-08,86.6323,kb/d
 secondary,Norway,Europe,Gas/diesel oil,Refinery output,2026-09,70.87,kb/d
+secondary,Norway,Europe,Gas/diesel oil,Refinery output,2026-10,71.7123,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2002-01,1058.9806,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2002-02,1119.15,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2002-03,1058.9806,kb/d
@@ -33308,6 +33412,7 @@ secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2026-06,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2026-07,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2026-08,,kb/d
 secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2026-09,,kb/d
+secondary,Russian Federation,Europe,Gas/diesel oil,Refinery output,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2002-01,429.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2002-02,481.0,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2002-03,440.0,kb/d
@@ -33605,6 +33710,7 @@ secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2026-06,1067.5
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2026-07,1012.7097,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2026-08,967.7097,kb/d
 secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2026-09,1085.8,kb/d
+secondary,Saudi Arabia,Middle East,Gas/diesel oil,Refinery output,2026-10,1013.2903,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Refinery output,2002-01,3507.7419,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Refinery output,2002-02,3497.5357,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Refinery output,2002-03,3359.9355,kb/d
@@ -33901,7 +34007,8 @@ secondary,United States of America,North America,Gas/diesel oil,Refinery output,
 secondary,United States of America,North America,Gas/diesel oil,Refinery output,2026-06,5135.6,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Refinery output,2026-07,5186.2581,kb/d
 secondary,United States of America,North America,Gas/diesel oil,Refinery output,2026-08,5145.6452,kb/d
-secondary,United States of America,North America,Gas/diesel oil,Refinery output,2026-09,5183.7333,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Refinery output,2026-09,5071.4,kb/d
+secondary,United States of America,North America,Gas/diesel oil,Refinery output,2026-10,5181.5806,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2002-01,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2002-02,,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2002-03,,kb/d
@@ -34199,6 +34306,7 @@ secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2026-06,0.0,kb/
 secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Gas/diesel oil,Refinery output,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2002-01,23.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2002-02,26.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2002-03,27.0,kb/d
@@ -34496,6 +34604,7 @@ secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2026-06,96.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2026-07,99.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2026-08,105.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2026-09,102.0,kb/d
+secondary,Algeria,Africa,Motor and aviation gasoline,Demand,2026-10,98.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Demand,2007-01,18.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Demand,2007-02,2.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Demand,2007-03,1.0,kb/d
@@ -34733,6 +34842,7 @@ secondary,Angola,Africa,Motor and aviation gasoline,Demand,2026-06,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Demand,2026-07,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Demand,2026-08,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Demand,2026-09,,kb/d
+secondary,Angola,Africa,Motor and aviation gasoline,Demand,2026-10,,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Demand,2002-01,283.6129,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Demand,2002-02,295.0,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Demand,2002-03,276.7097,kb/d
@@ -35324,8 +35434,9 @@ secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-04,663.91
 secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-05,761.3713,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-06,773.1023,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-07,792.7397,kb/d
-secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-08,774.579,kb/d
-secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-09,730.7367,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-08,772.9281,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-09,775.0927,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Demand,2026-10,716.52,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2002-01,234.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2002-02,254.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2002-03,239.0,kb/d
@@ -35623,6 +35734,7 @@ secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,202
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Demand,2026-10,,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2002-01,42.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2002-02,42.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2002-03,42.0,kb/d
@@ -35920,6 +36032,7 @@ secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2026-06,91.0,kb/
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2026-07,90.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2026-08,86.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2026-09,96.0,kb/d
+secondary,Kuwait,Middle East,Motor and aviation gasoline,Demand,2026-10,97.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Demand,2002-01,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Demand,2002-02,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Demand,2002-03,0.0,kb/d
@@ -36217,6 +36330,7 @@ secondary,Libya,Africa,Motor and aviation gasoline,Demand,2026-06,144.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Demand,2026-07,143.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Demand,2026-08,143.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Demand,2026-09,,kb/d
+secondary,Libya,Africa,Motor and aviation gasoline,Demand,2026-10,,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2002-01,,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2002-02,,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2002-03,,kb/d
@@ -36513,7 +36627,8 @@ secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-05,268.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-06,302.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-07,184.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-08,239.0,kb/d
-secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-09,,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-09,389.0,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Demand,2026-10,306.0,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Demand,2002-01,34.0726,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Demand,2002-02,35.9125,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Demand,2002-03,36.2532,kb/d
@@ -36811,6 +36926,7 @@ secondary,Norway,Europe,Motor and aviation gasoline,Demand,2026-06,16.055,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Demand,2026-07,17.1726,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Demand,2026-08,16.3548,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Demand,2026-09,10.985,kb/d
+secondary,Norway,Europe,Motor and aviation gasoline,Demand,2026-10,11.4484,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2002-01,633.2419,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2002-02,518.2571,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2002-03,550.6452,kb/d
@@ -37108,6 +37224,7 @@ secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2026-06,,
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2026-07,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2026-08,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2026-09,,kb/d
+secondary,Russian Federation,Europe,Motor and aviation gasoline,Demand,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2002-01,246.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2002-02,262.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2002-03,246.0,kb/d
@@ -37405,6 +37522,7 @@ secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2026-06,52
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2026-07,544.8065,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2026-08,497.1935,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2026-09,643.6,kb/d
+secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Demand,2026-10,568.6129,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Demand,2002-01,8309.0968,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Demand,2002-02,8685.9286,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Demand,2002-03,8761.9355,kb/d
@@ -37701,7 +37819,8 @@ secondary,United States of America,North America,Motor and aviation gasoline,Dem
 secondary,United States of America,North America,Motor and aviation gasoline,Demand,2026-06,8951.6,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Demand,2026-07,8983.7419,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Demand,2026-08,9018.8387,kb/d
-secondary,United States of America,North America,Motor and aviation gasoline,Demand,2026-09,9105.1667,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Demand,2026-09,8931.9333,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Demand,2026-10,8762.871,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2002-01,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2002-02,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2002-03,,kb/d
@@ -37999,6 +38118,7 @@ secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2026-06,0.0
 secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Motor and aviation gasoline,Demand,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2002-01,3.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2002-02,3.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2002-03,0.0,kb/d
@@ -38296,6 +38416,7 @@ secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2026-06,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2026-07,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2026-08,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2026-09,0.0,kb/d
+secondary,Algeria,Africa,Motor and aviation gasoline,Exports,2026-10,0.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Exports,2007-01,1.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Exports,2007-02,0.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Exports,2007-03,0.0,kb/d
@@ -38533,6 +38654,7 @@ secondary,Angola,Africa,Motor and aviation gasoline,Exports,2026-06,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Exports,2026-07,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Exports,2026-08,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Exports,2026-09,,kb/d
+secondary,Angola,Africa,Motor and aviation gasoline,Exports,2026-10,,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Exports,2002-01,57.2903,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Exports,2002-02,22.1429,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Exports,2002-03,108.7097,kb/d
@@ -39125,7 +39247,8 @@ secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-05,133.1
 secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-06,119.1357,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-07,102.36,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-08,121.6213,kb/d
-secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-09,125.6753,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-09,75.917,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Exports,2026-10,73.4681,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2002-01,0.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2002-02,0.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2002-03,0.0,kb/d
@@ -39423,6 +39546,7 @@ secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,20
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Exports,2026-10,,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2002-01,2.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2002-02,0.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2002-03,0.0,kb/d
@@ -39720,6 +39844,7 @@ secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2026-06,0.0,kb/
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2026-07,0.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2026-08,9.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2026-09,7.0,kb/d
+secondary,Kuwait,Middle East,Motor and aviation gasoline,Exports,2026-10,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Exports,2002-01,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Exports,2002-02,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Exports,2002-03,0.0,kb/d
@@ -40017,6 +40142,7 @@ secondary,Libya,Africa,Motor and aviation gasoline,Exports,2026-06,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Exports,2026-07,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Exports,2026-08,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Exports,2026-09,,kb/d
+secondary,Libya,Africa,Motor and aviation gasoline,Exports,2026-10,,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2002-01,0.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2002-02,0.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2002-03,0.0,kb/d
@@ -40313,7 +40439,8 @@ secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-05,0.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-06,22.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-07,21.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-08,52.0,kb/d
-secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-09,,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-09,0.0,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Exports,2026-10,131.0,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Exports,2002-01,87.771,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Exports,2002-02,49.1911,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Exports,2002-03,49.6097,kb/d
@@ -40611,6 +40738,7 @@ secondary,Norway,Europe,Motor and aviation gasoline,Exports,2026-06,132.9467,kb/
 secondary,Norway,Europe,Motor and aviation gasoline,Exports,2026-07,43.6129,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Exports,2026-08,153.7355,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Exports,2026-09,85.9083,kb/d
+secondary,Norway,Europe,Motor and aviation gasoline,Exports,2026-10,98.129,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2002-01,54.9871,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2002-02,60.8786,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2002-03,110.1677,kb/d
@@ -40908,6 +41036,7 @@ secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2026-06,
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2026-07,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2026-08,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2026-09,,kb/d
+secondary,Russian Federation,Europe,Motor and aviation gasoline,Exports,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2002-01,8.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2002-02,9.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2002-03,11.0,kb/d
@@ -41205,6 +41334,7 @@ secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2026-06,2
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2026-07,218.1935,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2026-08,315.6129,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2026-09,108.2,kb/d
+secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Exports,2026-10,196.0968,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Exports,2002-01,120.5161,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Exports,2002-02,120.8214,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Exports,2002-03,124.3548,kb/d
@@ -41501,7 +41631,8 @@ secondary,United States of America,North America,Motor and aviation gasoline,Exp
 secondary,United States of America,North America,Motor and aviation gasoline,Exports,2026-06,921.7667,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Exports,2026-07,895.9032,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Exports,2026-08,854.1613,kb/d
-secondary,United States of America,North America,Motor and aviation gasoline,Exports,2026-09,933.6333,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Exports,2026-09,853.9,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Exports,2026-10,946.6774,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2002-01,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2002-02,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2002-03,,kb/d
@@ -41799,6 +41930,7 @@ secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2026-06,0.
 secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Motor and aviation gasoline,Exports,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2002-01,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2002-02,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2002-03,0.0,kb/d
@@ -42096,6 +42228,7 @@ secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2026-06,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2026-07,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2026-08,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2026-09,0.0,kb/d
+secondary,Algeria,Africa,Motor and aviation gasoline,Imports,2026-10,0.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Imports,2007-01,12.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Imports,2007-02,9.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Imports,2007-03,13.0,kb/d
@@ -42333,6 +42466,7 @@ secondary,Angola,Africa,Motor and aviation gasoline,Imports,2026-06,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Imports,2026-07,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Imports,2026-08,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Imports,2026-09,,kb/d
+secondary,Angola,Africa,Motor and aviation gasoline,Imports,2026-10,,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Imports,2002-01,0.0,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Imports,2002-02,0.0,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Imports,2002-03,0.0,kb/d
@@ -42925,7 +43059,8 @@ secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-05,66.58
 secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-06,82.1723,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-07,96.0313,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-08,76.77,kb/d
-secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-09,79.329,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-09,88.4277,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Imports,2026-10,85.5752,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2002-01,55.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2002-02,71.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2002-03,58.0,kb/d
@@ -43223,6 +43358,7 @@ secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,20
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Imports,2026-10,,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2002-01,0.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2002-02,0.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2002-03,0.0,kb/d
@@ -43520,6 +43656,7 @@ secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2026-06,0.0,kb/
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2026-07,0.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2026-08,0.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2026-09,0.0,kb/d
+secondary,Kuwait,Middle East,Motor and aviation gasoline,Imports,2026-10,0.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Imports,2002-01,20.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Imports,2002-02,20.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Imports,2002-03,20.0,kb/d
@@ -43817,6 +43954,7 @@ secondary,Libya,Africa,Motor and aviation gasoline,Imports,2026-06,150.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Imports,2026-07,141.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Imports,2026-08,111.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Imports,2026-09,,kb/d
+secondary,Libya,Africa,Motor and aviation gasoline,Imports,2026-10,,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2002-01,50.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2002-02,113.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2002-03,41.0,kb/d
@@ -44113,7 +44251,8 @@ secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-05,37.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-06,114.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-07,0.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-08,95.0,kb/d
-secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-09,,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-09,64.0,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Imports,2026-10,98.0,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Imports,2002-01,11.1758,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Imports,2002-02,3.9232,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Imports,2002-03,4.9065,kb/d
@@ -44411,6 +44550,7 @@ secondary,Norway,Europe,Motor and aviation gasoline,Imports,2026-06,7.605,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Imports,2026-07,9.2677,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Imports,2026-08,6.5419,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Imports,2026-09,18.8717,kb/d
+secondary,Norway,Europe,Motor and aviation gasoline,Imports,2026-10,3.8161,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2002-01,0.0,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2002-02,0.0,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2002-03,0.0,kb/d
@@ -44708,6 +44848,7 @@ secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2026-06,
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2026-07,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2026-08,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2026-09,,kb/d
+secondary,Russian Federation,Europe,Motor and aviation gasoline,Imports,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2002-01,37.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2002-02,22.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2002-03,40.0,kb/d
@@ -45005,6 +45146,7 @@ secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2026-06,1
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2026-07,36.2903,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2026-08,35.0968,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2026-09,16.3,kb/d
+secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Imports,2026-10,2.5161,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Imports,2002-01,713.0968,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Imports,2002-02,708.3571,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Imports,2002-03,798.7742,kb/d
@@ -45301,7 +45443,8 @@ secondary,United States of America,North America,Motor and aviation gasoline,Imp
 secondary,United States of America,North America,Motor and aviation gasoline,Imports,2026-06,667.4667,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Imports,2026-07,551.9032,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Imports,2026-08,473.3871,kb/d
-secondary,United States of America,North America,Motor and aviation gasoline,Imports,2026-09,484.3333,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Imports,2026-09,531.5333,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Imports,2026-10,377.129,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2002-01,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2002-02,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2002-03,,kb/d
@@ -45599,6 +45742,7 @@ secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2026-06,0.
 secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Motor and aviation gasoline,Imports,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2002-01,28.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2002-02,24.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2002-03,37.0,kb/d
@@ -45896,6 +46040,7 @@ secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2026-06,103
 secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2026-07,95.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2026-08,98.0,kb/d
 secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2026-09,90.0,kb/d
+secondary,Algeria,Africa,Motor and aviation gasoline,Refinery output,2026-10,97.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2007-01,2.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2007-02,2.0,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2007-03,2.0,kb/d
@@ -46133,6 +46278,7 @@ secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2026-06,,kb/
 secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2026-07,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2026-08,,kb/d
 secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2026-09,,kb/d
+secondary,Angola,Africa,Motor and aviation gasoline,Refinery output,2026-10,,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Refinery output,2002-01,358.4194,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Refinery output,2002-02,358.3214,kb/d
 secondary,Brazil,South America,Motor and aviation gasoline,Refinery output,2002-03,326.6129,kb/d
@@ -46725,7 +46871,8 @@ secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-
 secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-06,732.727,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-07,711.2919,kb/d
 secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-08,738.8081,kb/d
-secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-09,695.4793,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-09,632.3573,kb/d
+secondary,Canada,North America,Motor and aviation gasoline,Refinery output,2026-10,680.749,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2002-01,179.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2002-02,183.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2002-03,181.0,kb/d
@@ -47023,6 +47170,7 @@ secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery o
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Motor and aviation gasoline,Refinery output,2026-10,,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2002-01,36.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2002-02,32.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2002-03,34.0,kb/d
@@ -47320,6 +47468,7 @@ secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2026-06
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2026-07,80.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2026-08,98.0,kb/d
 secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2026-09,78.0,kb/d
+secondary,Kuwait,Middle East,Motor and aviation gasoline,Refinery output,2026-10,96.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2002-01,15.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2002-02,15.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2002-03,15.0,kb/d
@@ -47617,6 +47766,7 @@ secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2026-06,13.0,
 secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2026-07,6.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2026-08,6.0,kb/d
 secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2026-09,,kb/d
+secondary,Libya,Africa,Motor and aviation gasoline,Refinery output,2026-10,,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2002-01,70.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2002-02,62.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2002-03,58.0,kb/d
@@ -47913,7 +48063,8 @@ secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-05,251
 secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-06,225.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-07,173.0,kb/d
 secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-08,252.0,kb/d
-secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-09,,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-09,286.0,kb/d
+secondary,Nigeria,Africa,Motor and aviation gasoline,Refinery output,2026-10,315.0,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2002-01,80.9565,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2002-02,82.9911,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2002-03,67.8726,kb/d
@@ -48211,6 +48362,7 @@ secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2026-06,95.7
 secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2026-07,98.4016,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2026-08,99.7645,kb/d
 secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2026-09,105.625,kb/d
+secondary,Norway,Europe,Motor and aviation gasoline,Refinery output,2026-10,110.6677,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2002-01,660.6194,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2002-02,670.5286,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2002-03,633.2419,kb/d
@@ -48508,6 +48660,7 @@ secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2026-07,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2026-08,,kb/d
 secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2026-09,,kb/d
+secondary,Russian Federation,Europe,Motor and aviation gasoline,Refinery output,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2002-01,204.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2002-02,205.0,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2002-03,181.0,kb/d
@@ -48805,6 +48958,7 @@ secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2026-07,524.1935,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2026-08,519.5161,kb/d
 secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2026-09,470.6,kb/d
+secondary,Saudi Arabia,Middle East,Motor and aviation gasoline,Refinery output,2026-10,494.6129,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2002-01,7929.3548,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2002-02,7853.3571,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2002-03,7874.3226,kb/d
@@ -49101,7 +49255,8 @@ secondary,United States of America,North America,Motor and aviation gasoline,Ref
 secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2026-06,8111.1333,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2026-07,8122.9032,kb/d
 secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2026-08,8161.8065,kb/d
-secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2026-09,9428.9333,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2026-09,8097.5667,kb/d
+secondary,United States of America,North America,Motor and aviation gasoline,Refinery output,2026-10,9363.4839,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2002-01,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2002-02,,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2002-03,,kb/d
@@ -49399,6 +49554,7 @@ secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,20
 secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Motor and aviation gasoline,Refinery output,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Total oil products,Demand,2002-01,114.0,kb/d
 secondary,Algeria,Africa,Total oil products,Demand,2002-02,128.0,kb/d
 secondary,Algeria,Africa,Total oil products,Demand,2002-03,125.0,kb/d
@@ -49696,6 +49852,7 @@ secondary,Algeria,Africa,Total oil products,Demand,2026-06,471.0,kb/d
 secondary,Algeria,Africa,Total oil products,Demand,2026-07,471.0,kb/d
 secondary,Algeria,Africa,Total oil products,Demand,2026-08,481.0,kb/d
 secondary,Algeria,Africa,Total oil products,Demand,2026-09,489.0,kb/d
+secondary,Algeria,Africa,Total oil products,Demand,2026-10,485.0,kb/d
 secondary,Angola,Africa,Total oil products,Demand,2007-01,29.0,kb/d
 secondary,Angola,Africa,Total oil products,Demand,2007-02,25.0,kb/d
 secondary,Angola,Africa,Total oil products,Demand,2007-03,15.0,kb/d
@@ -49933,6 +50090,7 @@ secondary,Angola,Africa,Total oil products,Demand,2026-06,,kb/d
 secondary,Angola,Africa,Total oil products,Demand,2026-07,,kb/d
 secondary,Angola,Africa,Total oil products,Demand,2026-08,,kb/d
 secondary,Angola,Africa,Total oil products,Demand,2026-09,,kb/d
+secondary,Angola,Africa,Total oil products,Demand,2026-10,,kb/d
 secondary,Brazil,South America,Total oil products,Demand,2002-01,1435.0,kb/d
 secondary,Brazil,South America,Total oil products,Demand,2002-02,1452.0,kb/d
 secondary,Brazil,South America,Total oil products,Demand,2002-03,1483.0,kb/d
@@ -50511,7 +50669,7 @@ secondary,Canada,North America,Total oil products,Demand,2025-03,2399.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2025-04,2234.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2025-05,2397.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2025-06,2454.0,kb/d
-secondary,Canada,North America,Total oil products,Demand,2025-07,2545.0,kb/d
+secondary,Canada,North America,Total oil products,Demand,2025-07,2553.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2025-08,2435.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2025-09,2672.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2025-10,2524.0,kb/d
@@ -50524,8 +50682,9 @@ secondary,Canada,North America,Total oil products,Demand,2026-04,2209.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2026-05,2385.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2026-06,2379.0,kb/d
 secondary,Canada,North America,Total oil products,Demand,2026-07,2683.0,kb/d
-secondary,Canada,North America,Total oil products,Demand,2026-08,2537.0,kb/d
-secondary,Canada,North America,Total oil products,Demand,2026-09,2354.0,kb/d
+secondary,Canada,North America,Total oil products,Demand,2026-08,2526.0,kb/d
+secondary,Canada,North America,Total oil products,Demand,2026-09,2594.0,kb/d
+secondary,Canada,North America,Total oil products,Demand,2026-10,2549.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2002-01,1173.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2002-02,1191.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2002-03,1155.0,kb/d
@@ -50823,6 +50982,7 @@ secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2026-06,,kb/
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Total oil products,Demand,2026-10,,kb/d
 secondary,Kuwait,Middle East,Total oil products,Demand,2002-01,160.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Demand,2002-02,152.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Demand,2002-03,156.0,kb/d
@@ -51120,6 +51280,7 @@ secondary,Kuwait,Middle East,Total oil products,Demand,2026-06,513.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Demand,2026-07,393.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Demand,2026-08,363.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Demand,2026-09,341.0,kb/d
+secondary,Kuwait,Middle East,Total oil products,Demand,2026-10,280.0,kb/d
 secondary,Libya,Africa,Total oil products,Demand,2002-01,0.0,kb/d
 secondary,Libya,Africa,Total oil products,Demand,2002-02,0.0,kb/d
 secondary,Libya,Africa,Total oil products,Demand,2002-03,0.0,kb/d
@@ -51417,6 +51578,7 @@ secondary,Libya,Africa,Total oil products,Demand,2026-06,403.0,kb/d
 secondary,Libya,Africa,Total oil products,Demand,2026-07,370.0,kb/d
 secondary,Libya,Africa,Total oil products,Demand,2026-08,365.0,kb/d
 secondary,Libya,Africa,Total oil products,Demand,2026-09,,kb/d
+secondary,Libya,Africa,Total oil products,Demand,2026-10,,kb/d
 secondary,Nigeria,Africa,Total oil products,Demand,2002-01,,kb/d
 secondary,Nigeria,Africa,Total oil products,Demand,2002-02,,kb/d
 secondary,Nigeria,Africa,Total oil products,Demand,2002-03,,kb/d
@@ -51713,7 +51875,8 @@ secondary,Nigeria,Africa,Total oil products,Demand,2026-05,504.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Demand,2026-06,615.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Demand,2026-07,378.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Demand,2026-08,449.0,kb/d
-secondary,Nigeria,Africa,Total oil products,Demand,2026-09,,kb/d
+secondary,Nigeria,Africa,Total oil products,Demand,2026-09,888.0,kb/d
+secondary,Nigeria,Africa,Total oil products,Demand,2026-10,556.0,kb/d
 secondary,Norway,Europe,Total oil products,Demand,2002-01,181.0763,kb/d
 secondary,Norway,Europe,Total oil products,Demand,2002-02,174.0348,kb/d
 secondary,Norway,Europe,Total oil products,Demand,2002-03,196.43,kb/d
@@ -52010,7 +52173,8 @@ secondary,Norway,Europe,Total oil products,Demand,2026-05,253.0,kb/d
 secondary,Norway,Europe,Total oil products,Demand,2026-06,206.0,kb/d
 secondary,Norway,Europe,Total oil products,Demand,2026-07,182.0,kb/d
 secondary,Norway,Europe,Total oil products,Demand,2026-08,265.0,kb/d
-secondary,Norway,Europe,Total oil products,Demand,2026-09,164.0,kb/d
+secondary,Norway,Europe,Total oil products,Demand,2026-09,169.0,kb/d
+secondary,Norway,Europe,Total oil products,Demand,2026-10,203.0,kb/d
 secondary,Russian Federation,Europe,Total oil products,Demand,2002-01,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Demand,2002-02,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Demand,2002-03,,kb/d
@@ -52308,6 +52472,7 @@ secondary,Russian Federation,Europe,Total oil products,Demand,2026-06,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Demand,2026-07,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Demand,2026-08,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Demand,2026-09,,kb/d
+secondary,Russian Federation,Europe,Total oil products,Demand,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Demand,2002-01,1056.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Demand,2002-02,1118.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Demand,2002-03,1091.0,kb/d
@@ -52605,6 +52770,7 @@ secondary,Saudi Arabia,Middle East,Total oil products,Demand,2026-06,2634.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Demand,2026-07,2582.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Demand,2026-08,2582.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Demand,2026-09,2574.0,kb/d
+secondary,Saudi Arabia,Middle East,Total oil products,Demand,2026-10,2453.0,kb/d
 secondary,United States of America,North America,Total oil products,Demand,2002-01,19799.8065,kb/d
 secondary,United States of America,North America,Total oil products,Demand,2002-02,19777.8571,kb/d
 secondary,United States of America,North America,Total oil products,Demand,2002-03,20130.2581,kb/d
@@ -52901,7 +53067,8 @@ secondary,United States of America,North America,Total oil products,Demand,2026-
 secondary,United States of America,North America,Total oil products,Demand,2026-06,20853.4667,kb/d
 secondary,United States of America,North America,Total oil products,Demand,2026-07,20734.5806,kb/d
 secondary,United States of America,North America,Total oil products,Demand,2026-08,20723.0323,kb/d
-secondary,United States of America,North America,Total oil products,Demand,2026-09,21602.3,kb/d
+secondary,United States of America,North America,Total oil products,Demand,2026-09,20725.0,kb/d
+secondary,United States of America,North America,Total oil products,Demand,2026-10,21296.2903,kb/d
 secondary,Venezuela,South America,Total oil products,Demand,2002-01,,kb/d
 secondary,Venezuela,South America,Total oil products,Demand,2002-02,,kb/d
 secondary,Venezuela,South America,Total oil products,Demand,2002-03,,kb/d
@@ -53199,6 +53366,7 @@ secondary,Venezuela,South America,Total oil products,Demand,2026-06,0.0,kb/d
 secondary,Venezuela,South America,Total oil products,Demand,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Total oil products,Demand,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Total oil products,Demand,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Total oil products,Demand,2026-10,0.0,kb/d
 secondary,Algeria,Africa,Total oil products,Exports,2002-01,204.0,kb/d
 secondary,Algeria,Africa,Total oil products,Exports,2002-02,164.0,kb/d
 secondary,Algeria,Africa,Total oil products,Exports,2002-03,219.0,kb/d
@@ -53496,6 +53664,7 @@ secondary,Algeria,Africa,Total oil products,Exports,2026-06,268.0,kb/d
 secondary,Algeria,Africa,Total oil products,Exports,2026-07,225.0,kb/d
 secondary,Algeria,Africa,Total oil products,Exports,2026-08,262.0,kb/d
 secondary,Algeria,Africa,Total oil products,Exports,2026-09,308.0,kb/d
+secondary,Algeria,Africa,Total oil products,Exports,2026-10,338.0,kb/d
 secondary,Angola,Africa,Total oil products,Exports,2007-01,20.0,kb/d
 secondary,Angola,Africa,Total oil products,Exports,2007-02,10.0,kb/d
 secondary,Angola,Africa,Total oil products,Exports,2007-03,20.0,kb/d
@@ -53733,6 +53902,7 @@ secondary,Angola,Africa,Total oil products,Exports,2026-06,,kb/d
 secondary,Angola,Africa,Total oil products,Exports,2026-07,,kb/d
 secondary,Angola,Africa,Total oil products,Exports,2026-08,,kb/d
 secondary,Angola,Africa,Total oil products,Exports,2026-09,,kb/d
+secondary,Angola,Africa,Total oil products,Exports,2026-10,,kb/d
 secondary,Brazil,South America,Total oil products,Exports,2002-01,83.0,kb/d
 secondary,Brazil,South America,Total oil products,Exports,2002-02,26.0,kb/d
 secondary,Brazil,South America,Total oil products,Exports,2002-03,236.0,kb/d
@@ -54325,7 +54495,8 @@ secondary,Canada,North America,Total oil products,Exports,2026-05,642.0,kb/d
 secondary,Canada,North America,Total oil products,Exports,2026-06,594.0,kb/d
 secondary,Canada,North America,Total oil products,Exports,2026-07,515.0,kb/d
 secondary,Canada,North America,Total oil products,Exports,2026-08,628.0,kb/d
-secondary,Canada,North America,Total oil products,Exports,2026-09,649.0,kb/d
+secondary,Canada,North America,Total oil products,Exports,2026-09,399.0,kb/d
+secondary,Canada,North America,Total oil products,Exports,2026-10,386.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2002-01,188.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2002-02,181.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2002-03,191.0,kb/d
@@ -54623,6 +54794,7 @@ secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2026-06,,kb
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Total oil products,Exports,2026-10,,kb/d
 secondary,Kuwait,Middle East,Total oil products,Exports,2002-01,543.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Exports,2002-02,501.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Exports,2002-03,537.0,kb/d
@@ -54920,6 +55092,7 @@ secondary,Kuwait,Middle East,Total oil products,Exports,2026-06,667.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Exports,2026-07,1106.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Exports,2026-08,1379.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Exports,2026-09,1067.0,kb/d
+secondary,Kuwait,Middle East,Total oil products,Exports,2026-10,1193.0,kb/d
 secondary,Libya,Africa,Total oil products,Exports,2002-01,152.0,kb/d
 secondary,Libya,Africa,Total oil products,Exports,2002-02,151.0,kb/d
 secondary,Libya,Africa,Total oil products,Exports,2002-03,146.0,kb/d
@@ -55217,6 +55390,7 @@ secondary,Libya,Africa,Total oil products,Exports,2026-06,23.0,kb/d
 secondary,Libya,Africa,Total oil products,Exports,2026-07,32.0,kb/d
 secondary,Libya,Africa,Total oil products,Exports,2026-08,37.0,kb/d
 secondary,Libya,Africa,Total oil products,Exports,2026-09,,kb/d
+secondary,Libya,Africa,Total oil products,Exports,2026-10,,kb/d
 secondary,Nigeria,Africa,Total oil products,Exports,2002-01,35.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Exports,2002-02,33.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Exports,2002-03,35.0,kb/d
@@ -55513,7 +55687,8 @@ secondary,Nigeria,Africa,Total oil products,Exports,2026-05,277.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Exports,2026-06,304.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Exports,2026-07,190.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Exports,2026-08,324.0,kb/d
-secondary,Nigeria,Africa,Total oil products,Exports,2026-09,,kb/d
+secondary,Nigeria,Africa,Total oil products,Exports,2026-09,0.0,kb/d
+secondary,Nigeria,Africa,Total oil products,Exports,2026-10,391.0,kb/d
 secondary,Norway,Europe,Total oil products,Exports,2002-01,230.7931,kb/d
 secondary,Norway,Europe,Total oil products,Exports,2002-02,177.5425,kb/d
 secondary,Norway,Europe,Total oil products,Exports,2002-03,141.839,kb/d
@@ -55811,6 +55986,7 @@ secondary,Norway,Europe,Total oil products,Exports,2026-06,391.0,kb/d
 secondary,Norway,Europe,Total oil products,Exports,2026-07,262.0,kb/d
 secondary,Norway,Europe,Total oil products,Exports,2026-08,324.0,kb/d
 secondary,Norway,Europe,Total oil products,Exports,2026-09,341.0,kb/d
+secondary,Norway,Europe,Total oil products,Exports,2026-10,251.0,kb/d
 secondary,Russian Federation,Europe,Total oil products,Exports,2002-01,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Exports,2002-02,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Exports,2002-03,,kb/d
@@ -56108,6 +56284,7 @@ secondary,Russian Federation,Europe,Total oil products,Exports,2026-06,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Exports,2026-07,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Exports,2026-08,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Exports,2026-09,,kb/d
+secondary,Russian Federation,Europe,Total oil products,Exports,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Exports,2002-01,314.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Exports,2002-02,506.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Exports,2002-03,456.0,kb/d
@@ -56405,6 +56582,7 @@ secondary,Saudi Arabia,Middle East,Total oil products,Exports,2026-06,1028.0,kb/
 secondary,Saudi Arabia,Middle East,Total oil products,Exports,2026-07,1122.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Exports,2026-08,1141.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Exports,2026-09,948.0,kb/d
+secondary,Saudi Arabia,Middle East,Total oil products,Exports,2026-10,1293.0,kb/d
 secondary,United States of America,North America,Total oil products,Exports,2002-01,405.2258,kb/d
 secondary,United States of America,North America,Total oil products,Exports,2002-02,624.1429,kb/d
 secondary,United States of America,North America,Total oil products,Exports,2002-03,390.1613,kb/d
@@ -56701,7 +56879,8 @@ secondary,United States of America,North America,Total oil products,Exports,2026
 secondary,United States of America,North America,Total oil products,Exports,2026-06,7043.3,kb/d
 secondary,United States of America,North America,Total oil products,Exports,2026-07,7102.871,kb/d
 secondary,United States of America,North America,Total oil products,Exports,2026-08,7264.3226,kb/d
-secondary,United States of America,North America,Total oil products,Exports,2026-09,7853.7333,kb/d
+secondary,United States of America,North America,Total oil products,Exports,2026-09,7151.7667,kb/d
+secondary,United States of America,North America,Total oil products,Exports,2026-10,7498.3226,kb/d
 secondary,Venezuela,South America,Total oil products,Exports,2002-01,,kb/d
 secondary,Venezuela,South America,Total oil products,Exports,2002-02,,kb/d
 secondary,Venezuela,South America,Total oil products,Exports,2002-03,,kb/d
@@ -56999,6 +57178,7 @@ secondary,Venezuela,South America,Total oil products,Exports,2026-06,366.0,kb/d
 secondary,Venezuela,South America,Total oil products,Exports,2026-07,332.0,kb/d
 secondary,Venezuela,South America,Total oil products,Exports,2026-08,228.0,kb/d
 secondary,Venezuela,South America,Total oil products,Exports,2026-09,335.0,kb/d
+secondary,Venezuela,South America,Total oil products,Exports,2026-10,202.0,kb/d
 secondary,Algeria,Africa,Total oil products,Imports,2002-01,1.0,kb/d
 secondary,Algeria,Africa,Total oil products,Imports,2002-02,6.0,kb/d
 secondary,Algeria,Africa,Total oil products,Imports,2002-03,0.0,kb/d
@@ -57296,6 +57476,7 @@ secondary,Algeria,Africa,Total oil products,Imports,2026-06,36.0,kb/d
 secondary,Algeria,Africa,Total oil products,Imports,2026-07,38.0,kb/d
 secondary,Algeria,Africa,Total oil products,Imports,2026-08,47.0,kb/d
 secondary,Algeria,Africa,Total oil products,Imports,2026-09,54.0,kb/d
+secondary,Algeria,Africa,Total oil products,Imports,2026-10,36.0,kb/d
 secondary,Angola,Africa,Total oil products,Imports,2007-01,29.0,kb/d
 secondary,Angola,Africa,Total oil products,Imports,2007-02,48.0,kb/d
 secondary,Angola,Africa,Total oil products,Imports,2007-03,27.0,kb/d
@@ -57533,6 +57714,7 @@ secondary,Angola,Africa,Total oil products,Imports,2026-06,,kb/d
 secondary,Angola,Africa,Total oil products,Imports,2026-07,,kb/d
 secondary,Angola,Africa,Total oil products,Imports,2026-08,,kb/d
 secondary,Angola,Africa,Total oil products,Imports,2026-09,,kb/d
+secondary,Angola,Africa,Total oil products,Imports,2026-10,,kb/d
 secondary,Brazil,South America,Total oil products,Imports,2002-01,173.0,kb/d
 secondary,Brazil,South America,Total oil products,Imports,2002-02,147.0,kb/d
 secondary,Brazil,South America,Total oil products,Imports,2002-03,175.0,kb/d
@@ -58125,7 +58307,8 @@ secondary,Canada,North America,Total oil products,Imports,2026-05,193.0,kb/d
 secondary,Canada,North America,Total oil products,Imports,2026-06,213.0,kb/d
 secondary,Canada,North America,Total oil products,Imports,2026-07,275.0,kb/d
 secondary,Canada,North America,Total oil products,Imports,2026-08,206.0,kb/d
-secondary,Canada,North America,Total oil products,Imports,2026-09,213.0,kb/d
+secondary,Canada,North America,Total oil products,Imports,2026-09,246.0,kb/d
+secondary,Canada,North America,Total oil products,Imports,2026-10,238.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2002-01,55.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2002-02,71.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2002-03,58.0,kb/d
@@ -58423,6 +58606,7 @@ secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2026-06,,kb
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Total oil products,Imports,2026-10,,kb/d
 secondary,Kuwait,Middle East,Total oil products,Imports,2002-01,0.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Imports,2002-02,0.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Imports,2002-03,0.0,kb/d
@@ -58720,6 +58904,7 @@ secondary,Kuwait,Middle East,Total oil products,Imports,2026-06,1.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Imports,2026-07,0.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Imports,2026-08,1.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Imports,2026-09,1.0,kb/d
+secondary,Kuwait,Middle East,Total oil products,Imports,2026-10,1.0,kb/d
 secondary,Libya,Africa,Total oil products,Imports,2002-01,20.0,kb/d
 secondary,Libya,Africa,Total oil products,Imports,2002-02,20.0,kb/d
 secondary,Libya,Africa,Total oil products,Imports,2002-03,20.0,kb/d
@@ -59017,6 +59202,7 @@ secondary,Libya,Africa,Total oil products,Imports,2026-06,295.0,kb/d
 secondary,Libya,Africa,Total oil products,Imports,2026-07,266.0,kb/d
 secondary,Libya,Africa,Total oil products,Imports,2026-08,231.0,kb/d
 secondary,Libya,Africa,Total oil products,Imports,2026-09,,kb/d
+secondary,Libya,Africa,Total oil products,Imports,2026-10,,kb/d
 secondary,Nigeria,Africa,Total oil products,Imports,2002-01,50.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Imports,2002-02,124.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Imports,2002-03,41.0,kb/d
@@ -59313,7 +59499,8 @@ secondary,Nigeria,Africa,Total oil products,Imports,2026-05,87.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Imports,2026-06,158.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Imports,2026-07,0.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Imports,2026-08,144.0,kb/d
-secondary,Nigeria,Africa,Total oil products,Imports,2026-09,,kb/d
+secondary,Nigeria,Africa,Total oil products,Imports,2026-09,83.0,kb/d
+secondary,Nigeria,Africa,Total oil products,Imports,2026-10,150.0,kb/d
 secondary,Norway,Europe,Total oil products,Imports,2002-01,75.7937,kb/d
 secondary,Norway,Europe,Total oil products,Imports,2002-02,76.0896,kb/d
 secondary,Norway,Europe,Total oil products,Imports,2002-03,69.9447,kb/d
@@ -59610,7 +59797,8 @@ secondary,Norway,Europe,Total oil products,Imports,2026-05,135.0,kb/d
 secondary,Norway,Europe,Total oil products,Imports,2026-06,158.0,kb/d
 secondary,Norway,Europe,Total oil products,Imports,2026-07,125.0,kb/d
 secondary,Norway,Europe,Total oil products,Imports,2026-08,136.0,kb/d
-secondary,Norway,Europe,Total oil products,Imports,2026-09,193.0,kb/d
+secondary,Norway,Europe,Total oil products,Imports,2026-09,194.0,kb/d
+secondary,Norway,Europe,Total oil products,Imports,2026-10,106.0,kb/d
 secondary,Russian Federation,Europe,Total oil products,Imports,2002-01,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Imports,2002-02,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Imports,2002-03,,kb/d
@@ -59908,6 +60096,7 @@ secondary,Russian Federation,Europe,Total oil products,Imports,2026-06,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Imports,2026-07,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Imports,2026-08,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Imports,2026-09,,kb/d
+secondary,Russian Federation,Europe,Total oil products,Imports,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Imports,2002-01,63.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Imports,2002-02,44.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Imports,2002-03,59.0,kb/d
@@ -60205,6 +60394,7 @@ secondary,Saudi Arabia,Middle East,Total oil products,Imports,2026-06,635.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Imports,2026-07,319.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Imports,2026-08,378.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Imports,2026-09,414.0,kb/d
+secondary,Saudi Arabia,Middle East,Total oil products,Imports,2026-10,296.0,kb/d
 secondary,United States of America,North America,Total oil products,Imports,2002-01,1361.5161,kb/d
 secondary,United States of America,North America,Total oil products,Imports,2002-02,1215.8571,kb/d
 secondary,United States of America,North America,Total oil products,Imports,2002-03,1378.6129,kb/d
@@ -60501,7 +60691,8 @@ secondary,United States of America,North America,Total oil products,Imports,2026
 secondary,United States of America,North America,Total oil products,Imports,2026-06,1402.2333,kb/d
 secondary,United States of America,North America,Total oil products,Imports,2026-07,1270.0968,kb/d
 secondary,United States of America,North America,Total oil products,Imports,2026-08,1189.1613,kb/d
-secondary,United States of America,North America,Total oil products,Imports,2026-09,1490.6667,kb/d
+secondary,United States of America,North America,Total oil products,Imports,2026-09,1206.6667,kb/d
+secondary,United States of America,North America,Total oil products,Imports,2026-10,1392.129,kb/d
 secondary,Venezuela,South America,Total oil products,Imports,2002-01,,kb/d
 secondary,Venezuela,South America,Total oil products,Imports,2002-02,,kb/d
 secondary,Venezuela,South America,Total oil products,Imports,2002-03,,kb/d
@@ -60799,6 +60990,7 @@ secondary,Venezuela,South America,Total oil products,Imports,2026-06,90.0,kb/d
 secondary,Venezuela,South America,Total oil products,Imports,2026-07,110.0,kb/d
 secondary,Venezuela,South America,Total oil products,Imports,2026-08,145.0,kb/d
 secondary,Venezuela,South America,Total oil products,Imports,2026-09,145.0,kb/d
+secondary,Venezuela,South America,Total oil products,Imports,2026-10,136.0,kb/d
 secondary,Algeria,Africa,Total oil products,Refinery output,2002-01,304.0,kb/d
 secondary,Algeria,Africa,Total oil products,Refinery output,2002-02,279.0,kb/d
 secondary,Algeria,Africa,Total oil products,Refinery output,2002-03,345.0,kb/d
@@ -61096,6 +61288,7 @@ secondary,Algeria,Africa,Total oil products,Refinery output,2026-06,614.0,kb/d
 secondary,Algeria,Africa,Total oil products,Refinery output,2026-07,536.0,kb/d
 secondary,Algeria,Africa,Total oil products,Refinery output,2026-08,617.0,kb/d
 secondary,Algeria,Africa,Total oil products,Refinery output,2026-09,662.0,kb/d
+secondary,Algeria,Africa,Total oil products,Refinery output,2026-10,675.0,kb/d
 secondary,Angola,Africa,Total oil products,Refinery output,2007-01,64.0,kb/d
 secondary,Angola,Africa,Total oil products,Refinery output,2007-02,58.0,kb/d
 secondary,Angola,Africa,Total oil products,Refinery output,2007-03,57.0,kb/d
@@ -61333,6 +61526,7 @@ secondary,Angola,Africa,Total oil products,Refinery output,2026-06,,kb/d
 secondary,Angola,Africa,Total oil products,Refinery output,2026-07,,kb/d
 secondary,Angola,Africa,Total oil products,Refinery output,2026-08,,kb/d
 secondary,Angola,Africa,Total oil products,Refinery output,2026-09,,kb/d
+secondary,Angola,Africa,Total oil products,Refinery output,2026-10,,kb/d
 secondary,Brazil,South America,Total oil products,Refinery output,2002-01,1442.0,kb/d
 secondary,Brazil,South America,Total oil products,Refinery output,2002-02,1461.0,kb/d
 secondary,Brazil,South America,Total oil products,Refinery output,2002-03,1488.0,kb/d
@@ -61925,7 +62119,8 @@ secondary,Canada,North America,Total oil products,Refinery output,2026-05,2475.0
 secondary,Canada,North America,Total oil products,Refinery output,2026-06,2646.0,kb/d
 secondary,Canada,North America,Total oil products,Refinery output,2026-07,2748.0,kb/d
 secondary,Canada,North America,Total oil products,Refinery output,2026-08,2801.0,kb/d
-secondary,Canada,North America,Total oil products,Refinery output,2026-09,2612.0,kb/d
+secondary,Canada,North America,Total oil products,Refinery output,2026-09,2591.0,kb/d
+secondary,Canada,North America,Total oil products,Refinery output,2026-10,2744.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2002-01,1360.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2002-02,1125.0,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2002-03,1114.0,kb/d
@@ -62223,6 +62418,7 @@ secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,202
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2026-07,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2026-08,,kb/d
 secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2026-09,,kb/d
+secondary,Iran (Islamic Rep.),Middle East,Total oil products,Refinery output,2026-10,,kb/d
 secondary,Kuwait,Middle East,Total oil products,Refinery output,2002-01,767.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Refinery output,2002-02,706.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Refinery output,2002-03,734.0,kb/d
@@ -62520,6 +62716,7 @@ secondary,Kuwait,Middle East,Total oil products,Refinery output,2026-06,639.0,kb
 secondary,Kuwait,Middle East,Total oil products,Refinery output,2026-07,719.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Refinery output,2026-08,901.0,kb/d
 secondary,Kuwait,Middle East,Total oil products,Refinery output,2026-09,651.0,kb/d
+secondary,Kuwait,Middle East,Total oil products,Refinery output,2026-10,827.0,kb/d
 secondary,Libya,Africa,Total oil products,Refinery output,2002-01,310.0,kb/d
 secondary,Libya,Africa,Total oil products,Refinery output,2002-02,310.0,kb/d
 secondary,Libya,Africa,Total oil products,Refinery output,2002-03,300.0,kb/d
@@ -62817,6 +63014,7 @@ secondary,Libya,Africa,Total oil products,Refinery output,2026-06,130.0,kb/d
 secondary,Libya,Africa,Total oil products,Refinery output,2026-07,102.0,kb/d
 secondary,Libya,Africa,Total oil products,Refinery output,2026-08,116.0,kb/d
 secondary,Libya,Africa,Total oil products,Refinery output,2026-09,,kb/d
+secondary,Libya,Africa,Total oil products,Refinery output,2026-10,,kb/d
 secondary,Nigeria,Africa,Total oil products,Refinery output,2002-01,211.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Refinery output,2002-02,219.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Refinery output,2002-03,196.0,kb/d
@@ -63113,7 +63311,8 @@ secondary,Nigeria,Africa,Total oil products,Refinery output,2026-05,665.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Refinery output,2026-06,626.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Refinery output,2026-07,435.0,kb/d
 secondary,Nigeria,Africa,Total oil products,Refinery output,2026-08,668.0,kb/d
-secondary,Nigeria,Africa,Total oil products,Refinery output,2026-09,,kb/d
+secondary,Nigeria,Africa,Total oil products,Refinery output,2026-09,681.0,kb/d
+secondary,Nigeria,Africa,Total oil products,Refinery output,2026-10,730.0,kb/d
 secondary,Norway,Europe,Total oil products,Refinery output,2002-01,293.6702,kb/d
 secondary,Norway,Europe,Total oil products,Refinery output,2002-02,296.8036,kb/d
 secondary,Norway,Europe,Total oil products,Refinery output,2002-03,284.8966,kb/d
@@ -63411,6 +63610,7 @@ secondary,Norway,Europe,Total oil products,Refinery output,2026-06,274.0,kb/d
 secondary,Norway,Europe,Total oil products,Refinery output,2026-07,297.0,kb/d
 secondary,Norway,Europe,Total oil products,Refinery output,2026-08,299.0,kb/d
 secondary,Norway,Europe,Total oil products,Refinery output,2026-09,242.0,kb/d
+secondary,Norway,Europe,Total oil products,Refinery output,2026-10,276.0,kb/d
 secondary,Russian Federation,Europe,Total oil products,Refinery output,2002-01,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Refinery output,2002-02,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Refinery output,2002-03,,kb/d
@@ -63708,6 +63908,7 @@ secondary,Russian Federation,Europe,Total oil products,Refinery output,2026-06,,
 secondary,Russian Federation,Europe,Total oil products,Refinery output,2026-07,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Refinery output,2026-08,,kb/d
 secondary,Russian Federation,Europe,Total oil products,Refinery output,2026-09,,kb/d
+secondary,Russian Federation,Europe,Total oil products,Refinery output,2026-10,,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2002-01,1326.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2002-02,1379.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2002-03,1306.0,kb/d
@@ -64005,6 +64206,7 @@ secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2026-06,24
 secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2026-07,2478.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2026-08,2297.0,kb/d
 secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2026-09,2285.0,kb/d
+secondary,Saudi Arabia,Middle East,Total oil products,Refinery output,2026-10,2436.0,kb/d
 secondary,United States of America,North America,Total oil products,Refinery output,2002-01,14056.4516,kb/d
 secondary,United States of America,North America,Total oil products,Refinery output,2002-02,14015.6071,kb/d
 secondary,United States of America,North America,Total oil products,Refinery output,2002-03,14085.129,kb/d
@@ -64301,7 +64503,8 @@ secondary,United States of America,North America,Total oil products,Refinery out
 secondary,United States of America,North America,Total oil products,Refinery output,2026-06,18816.3,kb/d
 secondary,United States of America,North America,Total oil products,Refinery output,2026-07,18821.2258,kb/d
 secondary,United States of America,North America,Total oil products,Refinery output,2026-08,18816.4516,kb/d
-secondary,United States of America,North America,Total oil products,Refinery output,2026-09,24341.2,kb/d
+secondary,United States of America,North America,Total oil products,Refinery output,2026-09,18140.2667,kb/d
+secondary,United States of America,North America,Total oil products,Refinery output,2026-10,23826.8065,kb/d
 secondary,Venezuela,South America,Total oil products,Refinery output,2002-01,,kb/d
 secondary,Venezuela,South America,Total oil products,Refinery output,2002-02,,kb/d
 secondary,Venezuela,South America,Total oil products,Refinery output,2002-03,,kb/d
@@ -64599,3 +64802,4 @@ secondary,Venezuela,South America,Total oil products,Refinery output,2026-06,0.0
 secondary,Venezuela,South America,Total oil products,Refinery output,2026-07,0.0,kb/d
 secondary,Venezuela,South America,Total oil products,Refinery output,2026-08,0.0,kb/d
 secondary,Venezuela,South America,Total oil products,Refinery output,2026-09,0.0,kb/d
+secondary,Venezuela,South America,Total oil products,Refinery output,2026-10,0.0,kb/d

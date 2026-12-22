@@ -2,8 +2,8 @@
   "status": "restricted",
   "decided_by": "data",
   "data_status": "restricted",
-  "latest_month": "2026-09",
-  "latest_pct_of_prewar": 77.4,
+  "latest_month": "2026-10",
+  "latest_pct_of_prewar": 88.6,
   "lowest_pct_of_prewar": 1.7,
   "lowest_month": "2026-05",
   "signal_country": "Kuwait",
@@ -72,11 +72,15 @@
     {
       "month": "2026-09",
       "pct": 77.4
+    },
+    {
+      "month": "2026-10",
+      "pct": 88.6
     }
   ],
   "context_country": "Saudi Arabia",
   "context_note": "Saudi Arabia can bypass the strait through its East-West pipeline to the Red Sea, so its exports fall less than the strait's traffic.",
-  "context_latest_pct_of_prewar": 76.5,
+  "context_latest_pct_of_prewar": 89.1,
   "context_monthly_pct_of_prewar": [
     {
       "month": "2025-09",
@@ -129,6 +133,10 @@
     {
       "month": "2026-09",
       "pct": 76.5
+    },
+    {
+      "month": "2026-10",
+      "pct": 89.1
     }
   ]
 }

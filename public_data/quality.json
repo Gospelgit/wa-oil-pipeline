@@ -1,14 +1,219 @@
 {
-  "checked_on": "2026-11-24",
-  "newest_month": "2026-09",
-  "rows": 64600,
+  "checked_on": "2026-12-22",
+  "newest_month": "2026-10",
+  "rows": 64804,
   "reference_values_present_pct": 100.0,
-  "revised_since_reference": 0,
-  "revised_examples": [],
+  "revised_since_reference": 35,
+  "revised_examples": [
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Production",
+      "month": "2025-07",
+      "value_ref": 4181.77,
+      "value": 4267.0045,
+      "change": 85.2
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Production",
+      "month": "2026-08",
+      "value_ref": 4353.63,
+      "value": 4370.0723,
+      "change": 16.4
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Production",
+      "month": "2026-09",
+      "value_ref": 4417.61,
+      "value": 4405.8873,
+      "change": -11.7
+    },
+    {
+      "table": "primary",
+      "country": "Norway",
+      "product": "Crude oil",
+      "flow": "Production",
+      "month": "2026-09",
+      "value_ref": 1967.62,
+      "value": 1741.6747,
+      "change": -225.9
+    },
+    {
+      "table": "primary",
+      "country": "United States of America",
+      "product": "Crude oil",
+      "flow": "Production",
+      "month": "2026-09",
+      "value_ref": 13952.7,
+      "value": 13991.1333,
+      "change": 38.4
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Imports",
+      "month": "2025-07",
+      "value_ref": 735.81,
+      "value": 872.9884,
+      "change": 137.2
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Imports",
+      "month": "2026-08",
+      "value_ref": 682.32,
+      "value": 681.1306,
+      "change": -1.2
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Imports",
+      "month": "2026-09",
+      "value_ref": 715.14,
+      "value": 531.377,
+      "change": -183.8
+    },
+    {
+      "table": "primary",
+      "country": "Norway",
+      "product": "Crude oil",
+      "flow": "Imports",
+      "month": "2026-09",
+      "value_ref": 56.5,
+      "value": 64.119,
+      "change": 7.6
+    },
+    {
+      "table": "primary",
+      "country": "United States of America",
+      "product": "Crude oil",
+      "flow": "Imports",
+      "month": "2026-09",
+      "value_ref": 6398.0,
+      "value": 6351.0667,
+      "change": -46.9
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Exports",
+      "month": "2025-07",
+      "value_ref": 3583.48,
+      "value": 3806.4861,
+      "change": 223.0
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Exports",
+      "month": "2026-08",
+      "value_ref": 3750.62,
+      "value": 3809.8145,
+      "change": 59.2
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Exports",
+      "month": "2026-09",
+      "value_ref": 3822.33,
+      "value": 3817.66,
+      "change": -4.7
+    },
+    {
+      "table": "primary",
+      "country": "United States of America",
+      "product": "Crude oil",
+      "flow": "Exports",
+      "month": "2026-09",
+      "value_ref": 4020.5,
+      "value": 4097.5667,
+      "change": 77.1
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Refinery intake",
+      "month": "2026-09",
+      "value_ref": 1195.15,
+      "value": 1138.594,
+      "change": -56.6
+    },
+    {
+      "table": "primary",
+      "country": "United States of America",
+      "product": "Crude oil",
+      "flow": "Refinery intake",
+      "month": "2026-09",
+      "value_ref": 16813.97,
+      "value": 16788.2667,
+      "change": -25.7
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Closing stocks",
+      "month": "2026-08",
+      "value_ref": 57279.64,
+      "value": 56107.81,
+      "change": -1171.8
+    },
+    {
+      "table": "primary",
+      "country": "Canada",
+      "product": "Crude oil",
+      "flow": "Closing stocks",
+      "month": "2026-09",
+      "value_ref": 63079.83,
+      "value": 56387.87,
+      "change": -6692.0
+    },
+    {
+      "table": "primary",
+      "country": "Norway",
+      "product": "Crude oil",
+      "flow": "Closing stocks",
+      "month": "2026-09",
+      "value_ref": 18343.93,
+      "value": 14135.66,
+      "change": -4208.3
+    },
+    {
+      "table": "primary",
+      "country": "United States of America",
+      "product": "Crude oil",
+      "flow": "Closing stocks",
+      "month": "2026-09",
+      "value_ref": 562994.0,
+      "value": 560210.0,
+      "change": -2784.0
+    }
+  ],
   "stopped_reporting": [
     {
       "country": "Angola",
       "last_month": "2023-11"
+    },
+    {
+      "country": "Brazil",
+      "last_month": "2026-07"
     },
     {
       "country": "Iran (Islamic Rep.)",
@@ -29,7 +234,7 @@
       "month": "2026-06",
       "value": 1060.0,
       "change_pct": 4316.7,
-      "score": 900.7
+      "score": 897.4
     },
     {
       "country": "Kuwait",
@@ -40,7 +245,7 @@
       "month": "2026-06",
       "value": 1650.0,
       "change_pct": 185.5,
-      "score": 142.1
+      "score": 142.2
     },
     {
       "country": "Norway",
@@ -51,18 +256,7 @@
       "month": "2026-06",
       "value": 45.4483,
       "change_pct": 6272.4,
-      "score": 64.2
-    },
-    {
-      "country": "Kuwait",
-      "product": "Crude oil",
-      "flow": "Production",
-      "prev_month": "2026-03",
-      "prev": 1200.0,
-      "month": "2026-04",
-      "value": 562.0,
-      "change_pct": -53.2,
-      "score": -40.7
+      "score": 65.5
     },
     {
       "country": "Saudi Arabia",
@@ -73,18 +267,40 @@
       "month": "2026-09",
       "value": 8372.1,
       "change_pct": 34.2,
-      "score": 21.7
+      "score": 21.8
     },
     {
-      "country": "Kuwait",
+      "country": "Nigeria",
+      "product": "Gas/diesel oil",
+      "flow": "Imports",
+      "prev_month": "2026-09",
+      "prev": 4.0,
+      "month": "2026-10",
+      "value": 40.0,
+      "change_pct": 900.0,
+      "score": 19.9
+    },
+    {
+      "country": "Saudi Arabia",
       "product": "Crude oil",
-      "flow": "Exports",
-      "prev_month": "2026-03",
-      "prev": 500.0,
-      "month": "2026-04",
-      "value": 41.0,
-      "change_pct": -91.8,
-      "score": -19.2
+      "flow": "Production",
+      "prev_month": "2026-09",
+      "prev": 8372.1,
+      "month": "2026-10",
+      "value": 10562.7097,
+      "change_pct": 26.2,
+      "score": 16.6
+    },
+    {
+      "country": "Saudi Arabia",
+      "product": "Crude oil",
+      "flow": "Production",
+      "prev_month": "2026-07",
+      "prev": 8135.0968,
+      "month": "2026-08",
+      "value": 6237.9032,
+      "change_pct": -23.3,
+      "score": -15.0
     },
     {
       "country": "Kuwait",
@@ -98,17 +314,6 @@
       "score": 14.9
     },
     {
-      "country": "Saudi Arabia",
-      "product": "Crude oil",
-      "flow": "Production",
-      "prev_month": "2026-07",
-      "prev": 8135.0968,
-      "month": "2026-08",
-      "value": 6237.9032,
-      "change_pct": -23.3,
-      "score": -14.9
-    },
-    {
       "country": "Nigeria",
       "product": "Gas/diesel oil",
       "flow": "Demand",
@@ -117,18 +322,18 @@
       "month": "2026-08",
       "value": 122.0,
       "change_pct": 351.9,
-      "score": 14.4
+      "score": 14.2
     },
     {
-      "country": "Nigeria",
+      "country": "Kuwait",
       "product": "Crude oil",
-      "flow": "Imports",
-      "prev_month": "2026-04",
-      "prev": 14.0,
-      "month": "2026-05",
-      "value": 144.0,
-      "change_pct": 928.6,
-      "score": 10.8
+      "flow": "Production",
+      "prev_month": "2026-09",
+      "prev": 1774.0,
+      "month": "2026-10",
+      "value": 2100.0,
+      "change_pct": 18.4,
+      "score": 14.1
     },
     {
       "country": "Kuwait",
@@ -139,7 +344,18 @@
       "month": "2026-05",
       "value": 383.0,
       "change_pct": 108.2,
-      "score": 10.7
+      "score": 10.5
+    },
+    {
+      "country": "Nigeria",
+      "product": "Crude oil",
+      "flow": "Imports",
+      "prev_month": "2026-04",
+      "prev": 14.0,
+      "month": "2026-05",
+      "value": 144.0,
+      "change_pct": 928.6,
+      "score": 10.0
     },
     {
       "country": "Saudi Arabia",
@@ -183,18 +399,7 @@
       "month": "2026-09",
       "value": 1774.0,
       "change_pct": -10.8,
-      "score": -8.2
-    },
-    {
-      "country": "Norway",
-      "product": "Crude oil",
-      "flow": "Refinery intake",
-      "prev_month": "2026-03",
-      "prev": 141.1019,
-      "month": "2026-04",
-      "value": 207.2233,
-      "change_pct": 46.9,
-      "score": 7.4
+      "score": -8.3
     },
     {
       "country": "Kuwait",
@@ -205,7 +410,18 @@
       "month": "2026-06",
       "value": 667.0,
       "change_pct": 74.2,
-      "score": 7.3
+      "score": 7.2
+    },
+    {
+      "country": "Nigeria",
+      "product": "Total oil products",
+      "flow": "Demand",
+      "prev_month": "2026-08",
+      "prev": 449.0,
+      "month": "2026-09",
+      "value": 888.0,
+      "change_pct": 97.8,
+      "score": 7.0
     },
     {
       "country": "Saudi Arabia",
@@ -219,15 +435,15 @@
       "score": 6.9
     },
     {
-      "country": "Saudi Arabia",
-      "product": "Crude oil",
-      "flow": "Imports",
-      "prev_month": "2026-03",
-      "prev": 25.8065,
-      "month": "2026-04",
-      "value": 0.0,
-      "change_pct": -100.0,
-      "score": -6.7
+      "country": "United States of America",
+      "product": "Total oil products",
+      "flow": "Refinery output",
+      "prev_month": "2026-09",
+      "prev": 18140.2667,
+      "month": "2026-10",
+      "value": 23826.8065,
+      "change_pct": 31.3,
+      "score": 6.6
     },
     {
       "country": "Kuwait",
@@ -238,7 +454,7 @@
       "month": "2026-07",
       "value": 1106.0,
       "change_pct": 65.8,
-      "score": 6.5
+      "score": 6.4
     },
     {
       "country": "Saudi Arabia",
@@ -249,18 +465,7 @@
       "month": "2026-09",
       "value": 643.6,
       "change_pct": 29.4,
-      "score": 6.4
-    },
-    {
-      "country": "Kuwait",
-      "product": "Crude oil",
-      "flow": "Refinery intake",
-      "prev_month": "2026-07",
-      "prev": 648.0,
-      "month": "2026-08",
-      "value": 830.0,
-      "change_pct": 28.1,
-      "score": 6.2
+      "score": 6.3
     },
     {
       "country": "Algeria",
@@ -274,14 +479,14 @@
       "score": 6.2
     },
     {
-      "country": "United States of America",
-      "product": "Total oil products",
-      "flow": "Refinery output",
-      "prev_month": "2026-08",
-      "prev": 18816.4516,
-      "month": "2026-09",
-      "value": 24341.2,
-      "change_pct": 29.4,
+      "country": "Kuwait",
+      "product": "Crude oil",
+      "flow": "Refinery intake",
+      "prev_month": "2026-07",
+      "prev": 648.0,
+      "month": "2026-08",
+      "value": 830.0,
+      "change_pct": 28.1,
       "score": 6.1
     },
     {
@@ -296,17 +501,6 @@
       "score": -6.0
     },
     {
-      "country": "Saudi Arabia",
-      "product": "Crude oil",
-      "flow": "Production",
-      "prev_month": "2026-03",
-      "prev": 6967.0968,
-      "month": "2026-04",
-      "value": 6316.0,
-      "change_pct": -9.3,
-      "score": -6.0
-    },
-    {
       "country": "Kuwait",
       "product": "Crude oil",
       "flow": "Refinery intake",
@@ -315,17 +509,17 @@
       "month": "2026-06",
       "value": 622.0,
       "change_pct": 26.4,
-      "score": 5.8
+      "score": 5.7
     },
     {
-      "country": "Saudi Arabia",
-      "product": "Gas/diesel oil",
-      "flow": "Imports",
-      "prev_month": "2026-03",
-      "prev": 24.0968,
-      "month": "2026-04",
-      "value": 103.2,
-      "change_pct": 328.3,
+      "country": "Kuwait",
+      "product": "Crude oil",
+      "flow": "Refinery intake",
+      "prev_month": "2026-09",
+      "prev": 668.0,
+      "month": "2026-10",
+      "value": 843.0,
+      "change_pct": 26.2,
       "score": 5.7
     },
     {
@@ -337,7 +531,18 @@
       "month": "2026-06",
       "value": 639.0,
       "change_pct": 30.4,
-      "score": 5.6
+      "score": 5.5
+    },
+    {
+      "country": "Saudi Arabia",
+      "product": "Crude oil",
+      "flow": "Production",
+      "prev_month": "2026-05",
+      "prev": 6560.7097,
+      "month": "2026-06",
+      "value": 7122.3,
+      "change_pct": 8.6,
+      "score": 5.4
     },
     {
       "country": "Libya",
@@ -354,45 +559,12 @@
       "country": "Kuwait",
       "product": "Motor and aviation gasoline",
       "flow": "Exports",
-      "prev_month": "2026-03",
-      "prev": 17.0,
-      "month": "2026-04",
+      "prev_month": "2026-09",
+      "prev": 7.0,
+      "month": "2026-10",
       "value": 0.0,
       "change_pct": -100.0,
       "score": -5.4
-    },
-    {
-      "country": "Saudi Arabia",
-      "product": "Crude oil",
-      "flow": "Production",
-      "prev_month": "2026-05",
-      "prev": 6560.7097,
-      "month": "2026-06",
-      "value": 7122.3,
-      "change_pct": 8.6,
-      "score": 5.4
-    },
-    {
-      "country": "Kuwait",
-      "product": "Total oil products",
-      "flow": "Exports",
-      "prev_month": "2026-03",
-      "prev": 384.0,
-      "month": "2026-04",
-      "value": 184.0,
-      "change_pct": -52.1,
-      "score": -5.2
-    },
-    {
-      "country": "Kuwait",
-      "product": "Total oil products",
-      "flow": "Refinery output",
-      "prev_month": "2026-08",
-      "prev": 901.0,
-      "month": "2026-09",
-      "value": 651.0,
-      "change_pct": -27.7,
-      "score": -5.2
     },
     {
       "country": "Libya",
@@ -403,6 +575,17 @@
       "month": "2026-07",
       "value": 25.0,
       "change_pct": -28.6,
+      "score": -5.1
+    },
+    {
+      "country": "Kuwait",
+      "product": "Total oil products",
+      "flow": "Refinery output",
+      "prev_month": "2026-08",
+      "prev": 901.0,
+      "month": "2026-09",
+      "value": 651.0,
+      "change_pct": -27.7,
       "score": -5.1
     },
     {
